@@ -6,6 +6,190 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-11-28 | IF YOU BELEIVE THE AI BUILDOUT CONTINUES > 👇 MEMORY MIGHT BE THE PLACE
+_john@ucptdashboard.com - captured 2026-11-29_
+
+IF YOU BELEIVE THE AI BUILD OUT CONTINUES > MEMORY MIGHT BE THE PLACE
+SOXL (SEMI's) will spike wildly in this recovery ... DRAM (HSM) not as much
+
+*BELOW: *I've posted a chatGPT breakdown of why HSM chips are so important
+👇
+
+Nvidia and its headwinds will probably not see the $200 again for a bit ...
+and long term I can see Nvidia's margins being eroded by cheaper AI chips
+like AMD's, Intel's and even some of the large Mag-7 stocks like Google
+making their own chips ... but the one piece of hardware that is needed
+that doesnt get talked about is the High Speed Memory chips that without
+them. Memory chips are the true bottelneck in what AI needs to work, speed.
+The case can be made that they are hand in hand , AI chips and HSM memory
+(High Speed Memory) ... some of the memory makers have said they have
+backlogs into 2028 ... I think if someone wanted AI exposure outside of
+Nvidia or AMD , check out DRAM , the ETF that has all of the major HSM chip
+makers like Micron , Sandisk , Broadcom and SK Hynix ...
+
+DRAM is something I will be using rather any individual names. With DRAM
+you have 1x exposure , can do weekly cash secured puts and covered calls. I
+plan to use it and thinking if might be a good PMCC candidate to 'set it
+and forget it' ... the major stock to watch is Micron as its a 12% position
+in the ETF and can move in big swings.
+
+👉 Monday I will doing something with DRAM feeling its bottom is in.
+ it has a 2x RAM ETF but will stock with DRAM for now.
+
+*BELOW: *I've posted a chatGPT breakdown of why HSM chips are so
+important 👇
+
+*AI processors and memory chips go hand in hand. *
+
+*You cannot build a high-performance AI system using NVIDIA's processors
+without advanced memory chips from companies like Micron, SK Hynix and
+Samsung.*
+
+While NVIDIA gets much of the attention, memory is one of the most critical
+components of the entire AI infrastructure buildout.
+
+Think of it this way:
+- NVIDIA: Provides the processing power — the brain.
+- Micron: Provides the memory that feeds information to the brain.
+- TSMC: Manufactures advanced processors and provides advanced chip
+packaging.
+It doesn't matter how powerful an AI processor is if it cannot access
+information fast enough to perform its calculations.
+
+*1. How NVIDIA and Micron work together*
+The most important type of memory for AI processors is called HBM (High
+Bandwidth Memory).
+
+Processing
+
+Memory
+
+Advanced memory chips are packaged alongside the GPU to provide extremely
+fast access to data.
+
+Micron actually works directly with NVIDIA to develop memory for its
+next-generation AI platforms. In March 2026, Micron announced volume
+shipments of its HBM4 memory designed for NVIDIA's Vera Rubin platform.
+Micron Investors
+
+*2. AI is becoming increasingly dependent on memory*
+Look at how much NVIDIA is increasing memory bandwidth between processor
+generations.
+AI processor memory bandwidth
+Terabytes of data transferred per secondNVIDIA Blackwell — HBM3E
+
+8 TB/s
+
+NVIDIA Rubin — HBM4
+
+22 TB/s
+
++175%
+Increase in memory bandwidth between generations, based on NVIDIA
+specifications.
+
+*This is significant. NVIDIA isn't simply making faster processors. It also
+needs substantially faster memory to take advantage of that processing
+power.*
+
+*3. Training AI versus using AI*
+
+This is particularly important from an investment standpoint.
+AI application Processing importance Memory importance
+Training AI models Extremely high Extremely high
+Generating AI responses High Extremely high
+AI reasoning Extremely high Extremely high
+Autonomous AI agents Extremely high Extremely high
+Long conversations and documents High Extremely high
+
+As AI moves from training models toward everyday use, reasoning and
+autonomous agents, memory bandwidth can increasingly become the performance
+bottleneck.
+
+NVIDIA itself acknowledges that the generation phase of AI inference is
+heavily constrained by memory performance.
+NVIDIA Technical Blog+1
+
+*4. The major players in the AI semiconductor industry*
+Company Ticker Primary AI contribution
+NVIDIA NVDA AI processors
+AMD AMD AI processors
+Micron MU HBM, DRAM and storage
+SK Hynix 000660.KS HBM and DRAM
+Samsung 005930.KS HBM, DRAM and storage
+Broadcom AVGO Custom AI chips and networking
+TSMC TSM Semiconductor manufacturing
+ASML ASML Chip manufacturing equipment
+Applied Materials AMAT Semiconductor production equipment
+Lam Research LRCX Semiconductor and memory production equipment
+
+*5. Why Micron is interesting from an investment standpoint*
+Micron has several potential avenues for growth within the AI industry:
+- More AI processors being deployed.
+- More memory capacity required per processor.
+- Increasing demand for higher-performance, higher-value memory.
+- Additional server memory and storage requirements.
+- Growth in AI inference and autonomous AI agents.
+Micron also benefits from AI platforms beyond NVIDIA, meaning its
+opportunity isn't necessarily tied to a single processor manufacturer.
+
+The primary investment risk is that memory has historically been a highly
+cyclical industry. Oversupply, competition, manufacturing expenses and
+falling memory prices can significantly impact profitability.
+My investment perspective
+I would consider advanced memory one of the most important subsectors of
+the AI revolution.
+
+If I were developing a bullish investment thesis around the continued
+expansion of AI infrastructure over the next three to five years, I would
+absolutely include memory manufacturers in my research alongside NVIDIA and
+AMD.
+
+NVIDIA sells the computational power of AI. Micron sells an increasingly
+critical component that allows that computational power to be utilized.
+
+They are complementary businesses, not competitors. That doesn't guarantee
+their stocks will perform equally well, but the technological relationship
+between them is extremely strong.
+
+---
+
+## 2026-11-28 | IS THERE PEACE OF MIND USING THE DOW AND S&P 500 🤔
+_john@cptdashboard.com - captured 2026-11-29_
+
+IS THERE PEACE OF MIND USING THE DOW AND S&P 500 🤔
+
+*BELOW*: The list of the 8 SPDR ETF's that are most common for income
+traders
+
+I noticed something that I hadn't during the last 3 major corrections ...
+using TNA and TQQQ the Nasdaq and Russell will fall 'basically' until the
+S&P 500 corrects at -10% (give or take) ...
+
+now that the S&P 500 has many of the huge AI stocks in it and they were the
+most volitile , it slipped -12% ... the DOW fell in concert but basically
+its -10% ... I think if the markets wreck again (they will) I think using
+the DOW and the S&P 500 for calls and puts makes more sense ... here is the
+list of the 8 major sectors ...
+
+👇 Take a look at what did ok in this washout and what did not
+
+•* SPDR S&P 500 ETF Trust (SPY) – Tracks the S&P 500 large-cap index.*
+• SPDR Gold Shares (GLD) – Tracks physical gold bullion.
+• Tech Select Sector SPDR Fund (XLK) – Covers U.S. information technology
+stocks.
+• *Financial Select Sector SPDR Fund (XLF) – Covers U.S. financial stocks.*
+• Health Care Select Sector SPDR Fund (XLV) – Covers U.S. health care
+stocks.
+• SPDR Dow Jones Industrial Average ETF Trust (DIA) – Tracks the Dow Jones
+
+*• SPDR Energy (XLE) 👈I will continue to use the leverage versions while
+using these ETF's support lines and downside protection and or buying
+protection puts where the numbers work out.*
+
+---
+
+
 ## 2026-11-27 | TRYING TO NOT TRADE BASED ON FOMO 😳 > MY PLAN 👇
 _john@cptdashboard.com - captured 2026-11-28_
 
