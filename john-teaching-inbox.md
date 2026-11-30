@@ -6,6 +6,41 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-11-29 | IN THIS CURRENT MARKET 🤞 PEOPLE ARE WORRIED 24 HOUR TRADING IS BAD
+_john@corepositiontrading.com - captured 2026-11-30_
+
+IN THIS CURRENT MARKET *🤞* PEOPLE ARE WORRIED 24 HOUR TRADING IS BAD
+
+*👉 I feel overnight trading starting December 6th will resemble the
+current after market trading we see today. *
+
+*🤔 These 3 items will be most important:*
+No limit orders, so smaller investors can trade more.
+Low liquidity means more volatile swings during big news cycles
+No options trading which does not surprise me
+
+I do think it adds stress to traders like us because now, when the trading
+day is over you can walk away and at least 'relax' from the moment. Now, we
+all might tend to 'check' the markets throughout the night until bedtime.
+
+👉 A lot will be said and discussed, but just remember that BIG wall street
+already move stocks after the market closes ...
+
+---
+
+## 2026-11-29 | MEMBERS VIDEO | 2027 Cash Flow Discussion (AI will be a drag) but we need income
+_john@corepositiontrading.com - captured 2026-11-30_
+
+MEMBERS VIDEO
+- 2027 Cash Flow Discussion (AI will be a drag) but we need income
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+PHONE App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/i3eLPInH4Rw>
+
+---
+
+
 ## 2026-11-28 | IF YOU BELEIVE THE AI BUILDOUT CONTINUES > 👇 MEMORY MIGHT BE THE PLACE
 _john@ucptdashboard.com - captured 2026-11-29_
 
