@@ -1,0 +1,25 @@
+name: CPT market tick (reliable trigger)
+
+# WHY: GitHub's own cron on this repo fires 3-8 HOURS late (Nov 2026: ~2 of 36 slots ran,
+# mostly after the close), so the in-hours scan + daily paper mark silently never happened.
+# A Claude cloud routine (exact timing) pushes an empty commit to THIS branch at fixed
+# in-session times; this workflow then dispatches the real job on MAIN. Push events from
+# the routine's GitHub App DO start runs (only GITHUB_TOKEN pushes don't). The GitHub cron
+# on main stays as a backup. This branch only ever holds this file + empty tick commits.
+on:
+  push:
+    branches: [claude/market-tick]
+
+permissions:
+  actions: write
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch the in-hours scan + daily mark on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run cpt-alerts.yml --ref main -R "$GITHUB_REPOSITORY"
+          echo "dispatched cpt-alerts.yml on main at $(TZ=America/New_York date '+%a %H:%M ET')"
