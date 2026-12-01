@@ -115,6 +115,34 @@ def _fmt_trades(items, label):
     return f"{label}: <b>{len(items)}</b>{tail}"
 
 
+
+def paper_health_line(now_et=None, ledger_path="paper-ledger.json"):
+    """One line on whether the PAPER BOOK is still being priced. Added 2026-12-01 after the mark
+    froze for 25 days (Nov 6 -> Dec 1) behind green Actions runs. Counts trading days (Mon-Fri)
+    since the last daily mark; LOUD if 2+ were missed (1 is tolerated for a market holiday)."""
+    try:
+        if now_et is None:
+            from zoneinfo import ZoneInfo
+            now_et = dt.datetime.now(ZoneInfo("America/New_York"))
+        with open(ledger_path) as f:
+            last = (json.load(f).get("meta") or {}).get("last_marked")
+        if not last:
+            return "⚠️ <b>PAPER BOOK has never been priced</b> - check cpt-alerts."
+        d, end = dt.date.fromisoformat(last), now_et.date()
+        if now_et.hour < 16:                      # today's session not closed yet - don't count it
+            end -= dt.timedelta(days=1)
+        missed = 0
+        while d < end:
+            d += dt.timedelta(days=1)
+            if d.weekday() < 5:
+                missed += 1
+        if missed >= 2:
+            return (f"🚨 <b>PAPER BOOK NOT PRICED since {last}</b> ({missed} trading days missed) "
+                    "- the in-hours mark is stalled, check the tick routine + cpt-alerts runs.")
+        return f"📈 paper book priced: {last} ✓"
+    except Exception as e:
+        return f"⚠️ paper-book health check failed: {str(e)[:80]}"
+
 def main():
     today = dt.date.today()
     parts = [f"\U0001F4D3 <b>CPT daily John-watch</b> {today.isoformat()}"]
@@ -194,6 +222,7 @@ def main():
     if not new:
         parts.append("\n<i>John quiet today ✓ (watcher alive)</i>")
 
+    parts.append(paper_health_line())
     sent = tg("\n".join(parts))
     print("[daily] digest sent:", sent, "| net-new:", len(new),
           "| teaching:", len(buckets["teaching"]))
