@@ -1,0 +1,51 @@
+name: CPT weekly mindset (publish)
+
+# The Saturday Claude routine ("CPT weekly mindset") reads the week's captured John emails
+# (john-teaching-inbox.md), updates john-thinking-log.md + john-weekly-mindset.md, and pushes
+# them to branch claude/weekly-mindset. This workflow copies those 2 files onto MAIN and sends
+# the short mindset note to Telegram (secrets stay in GitHub, never in the routine).
+on:
+  push:
+    branches: [claude/weekly-mindset]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cpt-weekly-mindset
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Copy the routine's 2 files onto main
+        run: |
+          git fetch origin claude/weekly-mindset
+          git checkout origin/claude/weekly-mindset -- john-thinking-log.md john-weekly-mindset.md
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "cpt-alert-bot"
+            git config user.email "cpt-alert-bot@users.noreply.github.com"
+            git add john-thinking-log.md john-weekly-mindset.md
+            git commit -m "weekly John mindset: distill the week's emails [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "nothing new"
+          fi
+      - name: Send the mindset note to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          head -c 3900 john-weekly-mindset.md > /tmp/msg.txt
+          curl -sS -o /tmp/tg.json -w "%{http_code}\n" \
+            "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text@/tmp/msg.txt" \
+            --data-urlencode "disable_web_page_preview=true"
+          grep -q '"ok":true' /tmp/tg.json || { echo "Telegram send FAILED"; cat /tmp/tg.json | head -c 300; exit 1; }

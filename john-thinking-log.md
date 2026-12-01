@@ -1,4 +1,5 @@
 # John's Thinking Log - situational-awareness & discretionary reasoning
+<!-- distilled-through: 2026-11-30 -->
 
 Our system has a mechanical gate (pos/RSI) + a deterministic context layer (`cpt_context.py`: regime,
 sector, earnings, seasonality). This log captures John's QUALITATIVE reasoning from his real emails -
@@ -95,6 +96,45 @@ John opened NVDL on 08-24 and posted a members video "NVIDIA EARNINGS TRADE - HO
 plays them via the 2x ETF. This TENSIONS our `cpt_context` "earnings-soon = avoid" flag (which we raised on
 NVDL). Flag for review: John's rule may be "size/structure around earnings," not "avoid." Verify by reading
 the video/body next pass before changing anything.
+## 2026-08-28 - weekly pass (3 reasoning-rich emails)
+
+### GGLL / Google pre-trade note (2026-08-23, "GOOGLE (GGLL) IS STILL A GOOD TRADE FOR ME") - his SCOUTING process
+Posted over the weekend, before Monday's actual open (the formal open landed 08-24 at CSP Prem ~$4.02):
+- **He prices the trade off static weekend option quotes before the market opens**, estimating time-value
+  cost (~$0.30) and annualized return (4.53% over 26 days) ahead of placing it Monday. Scouting happens
+  before entry day, not same-day.
+- **He explicitly flags thin downside protection as a risk, not just a green light.** "the $95 ITM strike
+  would place GGLL at the KC Bottom... which $5 doesn't seem like much downside protection" - he still likes
+  the trade, but names the risk out loud. Confirms our KC-band framing (bottom vs mid) is exactly his own
+  mental model, and that "near the band edge" is a flagged trade-off he weighs, not an automatic pass.
+
+### MAG-7 lineup expansion to ELIL/Eli Lilly (2026-08-27, "ADDING TO MY MAG-7... TRILLION DOLLAR CLUB") - his UNIVERSE-SELECTION process
+- **His trading universe is a short, explicit, named list** (NVDA, AAPL, GOOGL, MSFT, AMZN, META - Tesla
+  deliberately excluded) plus their 2x/3x leveraged-ETF vehicles (GGLL, AMZU, AAPU...). He is now adding a
+  7th name, LLY/ELIL, after "watching the chart for some time."
+- **Selection criteria stated explicitly:** mega/trillion-dollar market cap, "beautiful trading ranges"
+  (i.e., a name that respects a channel our KC-band gate can read), and a fundamentals check via the latest
+  earnings print (LLY Q2 revenue +48% to $23B, guidance raised to $85-87B). He is NOT chasing new names
+  freely - onboarding one new ticker is a slow, considered event ("I'm not looking to jump in with both
+  feet... slowly incorporate it into the rotation").
+- **Relevant to our engine:** our ticker universe is currently fixed; John's is a small, deliberately curated
+  list that grows rarely and only after a channel-quality + fundamentals check. If we ever expand our own
+  symbol list, this is the bar to clear (advise-only, no action - our current universe already includes
+  the vehicles he trades).
+
+### Cash-flow / liquidity lesson (2026-08-26, "KEEP SOME CASH AVAILABLE FOR CLOSING & OPENING") - his RISK-MANAGEMENT process
+- **He got capital-constrained mid-roll**, not by a bad trade: 25 TQQQ Aug-28 99-delta longs need rolling to
+  Sep-11, but some are still tethered to open weekly covered calls, and he lacks cash to buy all 25 new
+  longs while waiting. He is explicit this is a liquidity problem, not a P&L problem.
+- **He frames available buying power as an active risk-management input**, not a passing detail: "available
+  cash is part of your risk management... not just profits and losses." He is comfortable being temporarily
+  exposed into a binary catalyst (Nvidia earnings) while capital-constrained, because he sees the asymmetry
+  (upside frees him faster; downside just means staying in limbo, not a forced loss).
+- **Relevant to our engine:** `cpt_paper.py` currently assumes unlimited capital to open every gated signal.
+  This is a live account gap - real position sizing must reserve cash for in-flight rolls, not just for new
+  entries. Candidate for a future paper-engine capital-constraint model (advise-only, needs Yarden's ok
+  before wiring anything).
+
 ## 2026-08-28 - SHORT-PUT (CSP) management: John rolls, he does not sit for assignment (engine gap FIXED)
 
 Yarden: "JohnG never gets assigned on the short put leg - go over his emails." Pulled and read the actual
@@ -143,6 +183,102 @@ Corrected below. Still advise-only; the engine models no long-call roll yet, so 
 
 ---
 
+## 2026-12-01 - BACKLOG CATCH-UP (Sep 17 -> Nov 30; 92 captured emails read in full)
+
+Why this is late: the cloud captured every John email nightly, but nobody distilled the inbox into this
+log after 2026-09-17 (the at-desk step silently lapsed for 11 weeks). Fixed today: a weekly Saturday
+routine now does this pass automatically. Below = the net-new only; ~30 entries were video-link stubs or
+admin (travel, Chrome warning, Telegram rollout) and are skipped. Period context: Oct 1-14 he called a
+risk-off; Nov 5 "AI washout" (Nasdaq ~-20% top-to-bottom, S&P ~-12%, Dow ~-10%); he reported a ~-$300k
+drawdown on Oct 16 (LABU/DPST/TNA underwater).
+
+### A. He read the sell-off BEFORE it happened - the "failed-resistance" signal (Oct 1, Oct 14)
+- "The Nasdaq tried to break through top resistance 5 times... if by Friday it doesn't make that move,
+  they will take some profits." Same pattern he cites for Feb 2025 (8 failed tries -> correction).
+- Tell #2: a strong intraday rally that FADES (Nasdaq +250 -> closed +63) = "that's a sell-off".
+- His prescription: NEW money needs "extra diligence, extra downside"; it's fine to close an uncomfortable
+  position and re-enter later at the same basis - "no pride lost stepping back".
+- **Our view:** this is a mechanical, codeable regime tell our `cpt_context` regime layer does NOT have
+  (it reads trend/VIX, not repeated failed breaks of a prior high). Strongest new candidate - signal #7.
+
+### B. The biggest lesson of the period, in his own words: SIZING (Nov 17, Nov 27)
+- "I've identified what I need to change in my trading... sizing. I went too big on about 4 trades that I
+  should be about 1/2 on." And: "not go big in this time of FOMO... make sure our setups are rock solid."
+- **Our view (self-critique, not mirroring):** our own sim book shows the SAME failure - the large realized
+  long-roll losses are concentrated in a few leveraged names (DPST -33,580, IREN -20,465, NAIL -12,950).
+  Our engine sizes a flat 10%/trade regardless of regime. A regime-aware size cut (e.g. half size when
+  regime = RISK-OFF) is the most valuable change this period suggests - signal #8. Advise-only.
+
+### C. A NEW STRUCTURE: the "Hedged ITM Covered Call" = a collar (Nov 21-27, GGLL video Nov 22)
+- "The idea of downside protection in our ITM covered calls only protects us so far... that protection
+  wasn't enough." -> ~3-month trades that BUY A PUT as insurance; "our losses will be capped"; "we give up
+  some income". With a 99-delta long call, the put "offers true protection". Trades on UDOW/UPRO "with a
+  real protective put... a 'danger zone' of loss but it would be a capped loss."
+- **Our view:** a real change in his method, not a one-off. But he has not published the numbers yet (put
+  cost vs the 1.2-1.5%/week target), so we do NOT model it yet. Watch for 2-3 live hedged trades, then
+  replay one on a copy. Signal #9.
+
+### D. Universe drift AWAY from pure AI/Nasdaq (Nov 4, 20, 27, 28)
+- Dow and S&P held at ~-10% while the Nasdaq fell ~-20%, "every single time" -> he will use UDOW/UPRO more,
+  plus LABU (biotech: "do not have to guess if AI cap-ex is going to wreck a Mag-7"), DPST/FAS (financials
+  as a "safe haven" in the tech sell-off), ELIL (held up in the chaos).
+- AI exposure via DRAM (1x memory ETF, Micron ~12%) "rather than individual names"; weekly CSPs/CCs.
+- NVDL -> NVDX (Nov 19): same 2x NVIDIA exposure, ~half the price -> less capital tied up, more time.
+- **Our view:** our 12-name universe is tech-heavy and has no Dow/S&P vehicle. Candidate: add UPRO + UDOW
+  (both optionable, liquid). Universe change = Yarden's call. Signal #10.
+
+### E. How he actually picks the ITM strike (Oct 5, Sep 29 - members Q&A, explicit)
+- NOT by delta and NOT by IV ("I do not use IV in my trading decisions"). Process: (1) buy the 99-delta
+  ~2 weeks out; (2) find the ITM strike paying >= 1.2-1.5%/week on cash invested; (3) check WHERE that
+  strike sits: KC bottom / support / the lower edge of the Expected Stock Move calc for the timeframe.
+  Example: TNA $60, expected 1-week low ~$56 -> start looking at the $56 strike.
+- If the trade goes against him and price falls below the strike, he switches to OTM CCs until out.
+- "Planting my flag lower": take LESS premium for MORE downside protection and a better second trade.
+- **Our view:** confirms the 99-delta-first engine. Net-new = the expected-move lower bound as a strike
+  anchor. Check how `strategy_pick` chooses the ITM strike vs this (desk task). Signal #11.
+
+### F. "I DO NOT ROLL ITM trades" (Sep 25)
+- When the short call is deep ITM at expiry he closes BOTH legs (one-and-done) and re-enters next week,
+  because buying back an ITM call adds intrinsic to the cost basis.
+- **Our view:** this VALIDATES the forced Alpaca model (close the whole diagonal, reopen fresh) for the
+  winning-ITM case. It does not cover the underwater case (there he rolls the long and keeps selling).
+  Consistent with Fix #1 (book called-away only on a win).
+
+### G. The 250-day moving average is his support line now (Sep 24, Sep 30, Oct 20, Nov 10, Nov 18)
+- TNA "at its 250 MA... slow grind down could be ending"; DPST CSP strike under the 250 MA; META "below
+  its 250-day MA... the 250 will be our watermark"; S&P "the 250-day MA has repeatedly served as support".
+- Entry tell he restated: "trading OUTSIDE the KC bottom + RSI 23 = my indication to enter" (= our gate).
+- **Our view:** the 250-MA is a cheap context flag we don't compute. Candidate (advise-only), signal #12.
+
+### H. Earnings: he goes hands-off when a name is stretched INTO earnings (Oct 19, Oct 20)
+- ELIL "blew the KC top before earnings -> chances are it will fall back to at least the KC MID -> HANDS
+  OFF until earnings". METU "too early to establish a position, especially with earnings approaching."
+- **Our view:** this softens signal #5. He trades earnings when the name is LOW in range (NVDL Aug), and
+  avoids it when HIGH in range. Our blanket "earnings-soon = avoid" is closer to right than #5 assumed.
+
+### I. Cash-secured puts are back on the menu - as the defensive entry (Nov 10, 24, 30)
+- CSP trade ideas at deep support: TQQQ $38 (= Nasdaq -20% from top, "absolute bottom"), AMZU $32, DPST
+  $112 (under the 250-MA). Rules: strike at support; quote cash-on-cash % AND downside-protection %; if
+  assigned, start a CC campaign at the same strike. Multi-week "set it and forget it" (2-3 weeks).
+- He still says "I would use the 99-delta long call then do the same ITM strike" -> 99-delta stays his
+  primary; the CSP is the same trade for cash accounts. Does NOT reverse the 2026-09 shift.
+
+### J. The "Blended Trade" (Nov 10) - averaging down with 99-delta calls instead of shares
+- When underwater on shares, he buys 99-delta long calls with the money he'd have used for more shares ->
+  more exposure per dollar, lower exit price.
+- **Our view - we DISAGREE for our system:** this is averaging down into leveraged ETFs, the same week he
+  admits he was oversized. Our engine should NOT auto-average-down. Logged, not adopted.
+
+### K. Mindset (the recurring thread of the whole period)
+- "Stay the course"; "traders trade - if my account has money I can make money"; "trying not to trade
+  based on FOMO"; the GREEN TRADE motto: "capital movement became more important than squeezing every
+  dollar"; and honest reflection: "Did I overextend myself? Was I missing something obvious?"
+- He expects a dead-cat bounce and "another sell-off in late January" (possible Jan rate move).
+- Ignore for us: his income claims in the members email (marketing, unverified); Anthropic IPO opinion
+  (single-stock, not our universe); Dec 6 overnight trading (no options trade overnight - no impact).
+
+---
+
 ### RUNNING LEARNING SIGNAL (advise-only - do NOT wire without Yarden's ok; updated each week)
 1. **The catalyst-classification gap.** John's biggest edge over our mechanical gate = judging a dip as
    *profit-taking (buyable)* vs *fundamental break (avoid)*. Our gate can't see this. Candidate: extend
@@ -161,9 +297,23 @@ Corrected below. Still advise-only; the engine models no long-call roll yet, so 
    target - you must exit above it regardless of what you paid. Always roll the long BEFORE expiry or the
    market maker assigns you the shares. Our engine models no long-call roll at all - this is the spec for
    when we build it. Advise-only.
-5. **(2026-08-27) John trades earnings via 2x ETFs; he does NOT blanket-avoid.** He played NVDA earnings
+5. **(2026-08-27; TEMPERED 2026-12-01) John trades earnings via 2x ETFs, but only when LOW in range.** Oct-19 ELIL / Oct-20 METU he went hands-off when stretched into earnings - so our "earnings-soon=avoid" is mostly right; soften only for low-in-range names. He played NVDA earnings
    through NVDL (+$2,900 / 3 days). Tensions our `cpt_context` "earnings-soon = avoid" flag. Candidate: soften
    from AVOID to a size/structure caution. Verify against his earnings-trade video first; advise-only.
 6. **(2026-08-27) "Close" = manage the SHORT leg, never realize a campaign loss.** John's cheap-to-close +
    PAUSE on NAIL confirms it. Supports the roll-don't-close-red fix already shipped; net-new is modeling a
    PAUSE state (banked, long alive, no active short) distinct from ROLLED. Advise-only.
+7. **(2026-12-01) Failed-resistance regime tell.** Repeated failed breaks of a prior high (5x Oct-2026,
+   8x Feb-2025) + rallies that fade intraday = RISK-OFF coming. Codeable; cpt_context lacks it. Advise-only.
+8. **(2026-12-01) Regime-aware SIZING - the top candidate.** John: "sizing... went too big on 4 trades".
+   Our flat 10%/trade produced the same concentrated losses (DPST/IREN/NAIL). Candidate: half size when
+   regime = RISK-OFF. Needs Yarden's ok; validate on a replay copy first.
+9. **(2026-12-01) Hedged ITM CC (collar: + protective put, ~3-month).** New John structure after the
+   washout. Wait for his published numbers + 2-3 live trades before modeling.
+10. **(2026-12-01) Universe: add a Dow/S&P vehicle (UDOW/UPRO).** They fell ~half as much as the Nasdaq
+   in all 3 recent corrections; John is shifting there + LABU/DPST/FAS/ELIL + DRAM. Yarden's call.
+11. **(2026-12-01) ITM strike = expected-move lower bound + support + >=1.2-1.5%/wk.** Not delta, not IV.
+   Check strategy_pick against this (desk task).
+12. **(2026-12-01) 250-day MA as a support/context flag.** John cites it on S&P, TNA, DPST, META. Cheap to
+   compute; advise-only.
+13. **(2026-12-01) Do NOT adopt the "Blended Trade" (averaging down).** Conflicts with his own sizing lesson.
