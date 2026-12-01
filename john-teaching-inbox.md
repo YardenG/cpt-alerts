@@ -6,6 +6,48 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-11-30 | AMZU (Amazon 2x) CASH SECURED PUT TRADE IDEA > USING THE $32 STRIKE
+_john@corepositiontrading.com - captured 2026-12-01_
+
+AMZU CASH SECURED PUT TRADE IDEA > USING THE $32 STRIKE
+Looking at AMZUs near term support the $32 strike offers a 1.75% Cash on
+Cash % premium *with -5.58% of** downside protection* *(from where its
+trading to strike) *to start the trade.
+
+This trade would expire in -20 days and if assigned the shares we would
+start a Covered Call campaign using the $ 32 strike as our CC strike price.
+
+👉 Something that caught my eye, even in the AI washout trade Amazon held
+up much better and I would have no problem owning AMZU @ $32 should being
+assigned at $32 ... 5.47% for about 3 weeks , that fits the profile for
+1.2% a week , this would be more like 1.8% for the time frame
+
+---
+
+## 2026-11-30 | MEMBERS VIDEO | CHART / TRADE BREAKDOWN - AMAZON (AMZU)
+_john@corepositiontrading.com - captured 2026-12-01_
+
+MEMBERS VIDEO
+- CHART / TRADE BREAKDOWN - AMAZON (AMZU)
+NOTE: SGOV PLAN 👈
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+PHONE App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/Q6edylNS8EE>
+
+---
+
+## 2026-11-30 | BOUGHT 300 SHARES OF DPST @ $107.82 - NO ACTION TAKEN
+_john@corepositiontrading.com - captured 2026-12-01_
+
+BOUGHT 300 SHARES OF DPST @ $107.82 - NO ACTION TAKEN , YET 🤔
+I haven't decided what I will do ... I would usually do the ITM CC but Im
+feeling this could be something I want to watch for a couple of days. Just
+an FYI
+
+---
+
+
 ## 2026-11-29 | IN THIS CURRENT MARKET 🤞 PEOPLE ARE WORRIED 24 HOUR TRADING IS BAD
 _john@corepositiontrading.com - captured 2026-11-30_
 
