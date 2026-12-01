@@ -276,13 +276,19 @@ def save_state(s):
     with open(STATE, "w") as f:
         json.dump(s, f)
 
+def et_now():
+    """Current New York time. DST-correct (EDT in summer, EST in winter) - the old guard
+    hard-coded EDT in UTC and silently rejected every 20:00-21:00 UTC run after Nov DST."""
+    from zoneinfo import ZoneInfo
+    return dt.datetime.now(ZoneInfo("America/New_York"))
+
 def market_open_now():
-    """US regular hours, approx. EDT (summer) = 9:30-16:00 ET = 13:30-20:00 UTC, Mon-Fri."""
-    now = dt.datetime.utcnow()
+    """US regular hours 9:30-16:00 New York time, Mon-Fri (holidays: data guards handle thin quotes)."""
+    now = et_now()
     if now.weekday() >= 5:
         return False
     mins = now.hour * 60 + now.minute
-    return 13 * 60 + 30 <= mins <= 20 * 60
+    return 9 * 60 + 30 <= mins < 16 * 60
 
 def main():
     cfg = load_config()
@@ -372,11 +378,11 @@ def paper_maintenance(token, chat):
     All best-effort: any failure here must never touch the proven-live alert path."""
     if cpt_paper is None:
         return
-    now = dt.datetime.utcnow()
+    now = et_now()
     mins = now.hour * 60 + now.minute
-    if not (market_open_now() and mins >= 18 * 60):   # last ~2h in-session (18:00-20:00 UTC): live quotes, robust to cron jitter dropping the exact close slot; last_marked keeps it once/day
+    if not (market_open_now() and mins >= 14 * 60):   # last ~2h in-session (14:00-16:00 New York): live quotes; last_marked keeps it once/day
         return
-    today = dt.date.today().isoformat()
+    today = now.date().isoformat()
     try:
         if cpt_paper.meta_get("last_marked") != today:
             log = cpt_paper.mark()
