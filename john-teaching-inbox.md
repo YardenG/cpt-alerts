@@ -6,6 +6,52 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-02 | MEMBERS VIDEO | CHART / TRADE BREAKDOWN USING METU (META)
+_john@corepositiontrading.com - captured 2026-12-02_
+
+MEMBERS VIDEO
+- CHART / TRADE BREAKDOWN USING METU (META)
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+PHONE App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/J4cbldV_YFg>
+
+---
+
+## 2026-12-01 | METU TRADE IN FOCUS > USING THE $21 STRIKE FOR (10) DAYS 🤔
+_john@cptdashboard.com - captured 2026-12-02_
+
+METU TRADE IN FOCUS > USING THE $21 STRIKE FOR (10) DAYS 🤔
+METU is trading in such a range where I feel if I entered a trade at this
+$21 strike and were assigned the shares (or having to keep a 99 Delta
+position open) I could both 1) good premium for this trade 2) and a good
+starting point for my second trade if needed. See the attached chart/trade
+setup below 👇
+
+Something to note: 👇
+Citizens analyst Andrew Boone reiterated a Market Outperform rating on Meta
+on Monday and maintained a price target of $885.
+
+---
+
+## 2026-12-01 | UCPTD PHONE / DESKTOP APP UPDATES > EXCLUSIVE MEMBERS VIDEOS
+_john@corepositiontrading.com - captured 2026-12-02_
+
+UCPTD PHONE / DESKTOP APP UPDATES > EXCLUSIVE MEMBERS VIDEOS
+*As a reminder, the phone app includes a tab at the bottom* where you can
+access *all member-exclusive videos*. You can watch them directly inside
+the app whenever new content is posted.
+
+*WHERE: *Download Hub , Click the link on your phone or desktop.
+*  (remember to copy/save link as a desktop icon for quick entry)*
+
+*HOW: *It might ask for the PIN , check email , enter PIN , enter App
+
+*NEW METU Trade breakdown* video coming tomorrow morning 😁
+
+---
+
+
 ## 2026-11-30 | AMZU (Amazon 2x) CASH SECURED PUT TRADE IDEA > USING THE $32 STRIKE
 _john@corepositiontrading.com - captured 2026-12-01_
 
