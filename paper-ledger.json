@@ -627,11 +627,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 53.0,
-        "exp": "Dec-07",
-        "exp_ts": 1796601600,
-        "sold": 1.71,
-        "cycle_opened": "2026-12-01",
+        "strike": 52.0,
+        "exp": "Dec-09",
+        "exp_ts": 1796774400,
+        "sold": 1.65,
+        "cycle_opened": "2026-12-02",
         "cost_cc_bid": 1.47
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -767,9 +767,20 @@
           "coc": 4.83,
           "days": 25,
           "reason": "CSP expired OTM"
+        },
+        {
+          "closed": "2026-12-02",
+          "strike": 53.0,
+          "sold": 1.71,
+          "buyback": 1.68,
+          "income_ps": 0.03,
+          "income_usd": 30.0,
+          "coc": 0.06,
+          "days": 1,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": 12140.0,
+      "premium_banked": 12170.0,
       "events": [
         {
           "date": "2026-08-18",
@@ -2323,7 +2334,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-01",
+    "last_marked": "2026-12-02",
     "last_digest_week": "2026-W45"
   }
 }
