@@ -6,6 +6,66 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-03 | TRAVELING TODAY - CALIFORNIA TO SOUTH CAROLINA
+_john@cptdashboard.com - captured 2026-12-03_
+
+TRAVELING TODAY
+I will be traveling tomorrow on a plane from California time 8am to South
+Carolina
+
+Markets are digesting many things today ... I'm staying staying the course
+and will be online tomorrow closing and rolling trades into the Dec-11th
+expiration
+
+🙏 📈  talk to you on the other side ♥️
+
+If you have questions, send them and I will get to them once I can 👈
+-
+
+---
+
+## 2026-12-02 | YOUTUBE VIDEO | CHART BREAKDOWN - POOR MAN'S COVERED CALL USING APPLE (AAPU)
+_john@cptdashboard.com - captured 2026-12-03_
+
+MEMBERS VIDEO
+
+😳 This video has me promoting the membership to those interested in
+learning more about the Poor Man's Covered Call from me and the Video
+Masterclass video series on the download hub . You know I don't like
+sending you these because you're a member but I wanted to share because the
+trade setup and the Poor Man's Covered Call trade is explained in 'straight
+talk' detail 🙏 ♥️
+
+- CHART BREAKDOWN - POOR MAN'S COVERED CALL USING APPLE (AAPU)
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+PHONE App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/UOg4OezgRwU>
+
+---
+
+## 2026-12-02 | S&P 500 RE-CAPTURES ITS 200 MOVING AVERAGE > NOW WHAT? 🤔
+_john@corepositiontrading.com - captured 2026-12-03_
+
+S&P 500 RE-CAPTURES ITS 200 MOVING AVERAGE > NOW WHAT? 🤔
+The FEAR that ran through the streets of Wall Street have seemed to calm
+down ... the VIX is trading @ 18 ... 16 to 18 is "normal" ... the S&P 500
+rallies to its 200 moving average ... so we could see a pull back as they
+may want to re-test the bottom ... or now trade this sideways to higher ...
+I'm just staying calm, not chasing and will let this play out ...
+corrections happen when the index's can not break through new resistance
+(like the last 2 corrections) so ... Mag-7 earnings could be that moment
+again ... we will see. I'm placing trades, trading smaller and picking my
+spots as I can.
+
+I am looking to keep a UPRO trade on as well as adding TNA ... TQQQ is
+temping but that is where all the near term risk is ... we will see
+
+🤞🙏
+
+---
+
+
 ## 2026-12-02 | MEMBERS VIDEO | CHART / TRADE BREAKDOWN USING METU (META)
 _john@corepositiontrading.com - captured 2026-12-02_
 
