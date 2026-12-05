@@ -6,6 +6,35 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-04 | TECH JUST CAN NOT GET OUT OF ITS OWN WAY 😡 THE OTHERS MIGHT HAVE
+_john@cptdashboard.com - captured 2026-12-05_
+
+TECH JUST CAN NOT GET OUT OF ITS OWN WAY 😡  THE OTHERS MIGHT HAVE
+Because doing covered calls is my job in retirement , I have to find ways
+to shake off this recent market , find confidence and things I use to do
+covered calls and cash secured puts on ... Tech is so wishy washy right now
+... one day its screaming higher , next its falling again ... watching how
+the Dow and S&P 500 held up during the sell off (-10% and -12%
+respectfully) is something worth noting and I have ... also the Russell
+2000 found is bottom and has moved off it.
+
+The VIX has calmed down and might trade under 18 again should this whole
+Nvidia news slowly go away ... and it should , my thinking , yesterday
+would have revealed something nasty and today might have been worse. So my
+focus right now is Mag-7 (not NVDA) and Dow S&P and Russell ... and will go
+small , 5 contracts with different strikes ... using the Nasdaq in spots
+like today using downside. Apple, Amazon, Eli Lilly and Google are holding
+up where Microsoft has run into those same old 'AI ghost' ideas where AI
+models will take market share ... which if they think AI could take there
+business (cloud) wouldnt you think Amazon and Google's cloud would be
+suffering as well?
+
+Its just crazy ... this AI trade continues to bring volatility to a market
+that usually would be rather steady.
+
+---
+
+
 ## 2026-12-03 | TRAVELING TODAY - CALIFORNIA TO SOUTH CAROLINA
 _john@cptdashboard.com - captured 2026-12-03_
 
