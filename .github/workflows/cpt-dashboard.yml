@@ -41,5 +41,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - id: deployment
+      # GitHub sometimes can't "see" the just-uploaded artifact for a few seconds
+      # ("No artifacts named github-pages were found") - a flaky race on GitHub's side,
+      # not our code. Try once quietly, wait, retry; only the retry can fail the run.
+      - id: first_try
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+      - if: steps.first_try.outcome == 'failure'
+        run: sleep 30
+      - id: retry
+        if: steps.first_try.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - id: deployment
+        run: echo "page_url=${{ steps.first_try.outputs.page_url || steps.retry.outputs.page_url }}" >> "$GITHUB_OUTPUT"
