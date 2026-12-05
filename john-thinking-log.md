@@ -1,5 +1,5 @@
 # John's Thinking Log - situational-awareness & discretionary reasoning
-<!-- distilled-through: 2026-11-30 -->
+<!-- distilled-through: 2026-12-04 -->
 
 Our system has a mechanical gate (pos/RSI) + a deterministic context layer (`cpt_context.py`: regime,
 sector, earnings, seasonality). This log captures John's QUALITATIVE reasoning from his real emails -
@@ -279,12 +279,60 @@ drawdown on Oct 16 (LABU/DPST/TNA underwater).
 
 ---
 
+## 2026-12-05 - weekly pass (3 emails read, 4 skipped)
+
+Read in full: Dec-01 METU $21 strike, Dec-02 S&P 500 re-captures 200 MA, Dec-04 "Tech just can not get out
+of its own way". Skipped: Dec-01 app/video-tab notice (admin), Dec-02 METU members-video stub, Dec-02 AAPU
+YouTube stub, Dec-03 travel notice (its only content: "staying the course", rolling into the Dec-11 expiry).
+
+### A. Regime read: calmer, but not trusting it (Dec 2, Dec 4)
+- VIX "trading @ 18 ... 16 to 18 is 'normal'"; S&P "rallies to its 200 moving average ... so we could see
+  a pull back as they may want to re-test the bottom ... or now trade this sideways to higher".
+- Restates the failed-resistance idea: "corrections happen when the index's can not break through new
+  resistance (like the last 2 corrections) ... Mag-7 earnings could be that moment again".
+- Dec 4: "Tech is so wishy washy ... one day its screaming higher, next its falling again"; the Dow and
+  S&P "held up during the sell off (-10% and -12% respectfully)"; "the Russell 2000 found is bottom".
+- **Our view:** agree, and it is mostly a duplicate of 2026-12-01 sections A, D and G. Two small adds:
+  (1) he now names the 200-day MA on the S&P, not only the 250, so the point is "a long MA as the line",
+  not one exact length; (2) he gives a number for a calm VIX (16-18). Our regime layer already reads VIX,
+  so this is a confirmation, not a new rule. His "Nvidia news should slowly go away" is a forecast, and we
+  do not trade forecasts. Engine impact: nothing new.
+
+### B. Sizing: smaller, spread over several strikes (Dec 2, Dec 4)
+- "I'm placing trades, trading smaller and picking my spots"; "will go small, 5 contracts with different
+  strikes".
+- **Our view:** agree. This is the Nov-27 sizing lesson put into practice, and it backs signal #8
+  (regime-aware size cut). Net-new is the idea of splitting one small position across several strikes
+  (a strike ladder). One data point, no follow-up numbers yet. Logged as signal #14, watch only.
+
+### C. Where he is pointing money (Dec 2, Dec 4)
+- "keep a UPRO trade on as well as adding TNA ... TQQQ is temping but that is where all the near term risk
+  is". Focus: "Mag-7 (not NVDA) and Dow S&P and Russell". "Apple, Amazon, Eli Lilly and Google are holding
+  up where Microsoft has run into those same old 'AI ghost' ideas".
+- He questions the Microsoft fear ("wouldnt you think Amazon and Google's cloud would be suffering as
+  well?") but still steers away from it for now.
+- **Our view:** agree. More evidence for signal #10 (Dow/S&P vehicle). The Microsoft note is a clean
+  example of signal #1 (judging WHY a name is down) - and worth noting that even when he thinks the fear
+  is overdone, his action is to wait, not to buy the dip. That is a more cautious use of #1 than we had
+  assumed. Engine impact: none; supports keeping #1 advise-only.
+
+### D. METU: pick the strike where assignment is fine (Dec 1)
+- "if I entered a trade at this $21 strike and were assigned the shares (or having to keep a 99 Delta
+  position open) I could both 1) good premium for this trade 2) and a good starting point for my second
+  trade if needed." 10-day trade; premium figures were only in an attached chart, not in the text.
+- He also cites an analyst keeping a Meta price target of $885.
+- **Our view:** the strike logic duplicates 2026-12-01 E ("planting my flag lower") and the Jun "KNOW THE
+  TRADE" rule: +1 for signal #11. We DISAGREE with leaning on analyst price targets; our engine does not
+  use them and should not start. Engine impact: nothing.
+
 ### RUNNING LEARNING SIGNAL (advise-only - do NOT wire without Yarden's ok; updated each week)
 1. **The catalyst-classification gap.** John's biggest edge over our mechanical gate = judging a dip as
    *profit-taking (buyable)* vs *fundamental break (avoid)*. Our gate can't see this. Candidate: extend
    cpt_context toward a "why is it down" read (recent earnings? sector news? macro?) - we already have
    earnings proximity; the news/catalyst angle was deferred (the LLM `/why`). This is the strongest
    argument yet for that deferred layer. Still advise-only; watch for more instances first.
+   +1 2026-12-04 MSFT "AI ghost": he doubts the fear but still waits rather than buying - his read
+   gates caution more than entries.
 2. **Confirmations (already in our engine, now validated by John's own words):** entry at/around the KC
    MID; broad-market regime as backdrop; the limit-order-at-the-number exit discipline.
 3. **(2026-08-15) Long-call/short-call expiry offset.** John says he now buys the 99-delta long call
@@ -305,15 +353,22 @@ drawdown on Oct 16 (LABU/DPST/TNA underwater).
    PAUSE state (banked, long alive, no active short) distinct from ROLLED. Advise-only.
 7. **(2026-12-01) Failed-resistance regime tell.** Repeated failed breaks of a prior high (5x Oct-2026,
    8x Feb-2025) + rallies that fade intraday = RISK-OFF coming. Codeable; cpt_context lacks it. Advise-only.
+   +1 2026-12-02 restated ("can not break through new resistance"; Mag-7 earnings as the next test).
 8. **(2026-12-01) Regime-aware SIZING - the top candidate.** John: "sizing... went too big on 4 trades".
    Our flat 10%/trade produced the same concentrated losses (DPST/IREN/NAIL). Candidate: half size when
    regime = RISK-OFF. Needs Yarden's ok; validate on a replay copy first.
+   +1 2026-12-02 "trading smaller and picking my spots"; +1 2026-12-04 "go small, 5 contracts".
 9. **(2026-12-01) Hedged ITM CC (collar: + protective put, ~3-month).** New John structure after the
    washout. Wait for his published numbers + 2-3 live trades before modeling.
 10. **(2026-12-01) Universe: add a Dow/S&P vehicle (UDOW/UPRO).** They fell ~half as much as the Nasdaq
    in all 3 recent corrections; John is shifting there + LABU/DPST/FAS/ELIL + DRAM. Yarden's call.
+   +1 2026-12-02/04 keeping UPRO, adding TNA, avoiding TQQQ; Dow/S&P "held up" again.
 11. **(2026-12-01) ITM strike = expected-move lower bound + support + >=1.2-1.5%/wk.** Not delta, not IV.
    Check strategy_pick against this (desk task).
+   +1 2026-12-01 METU $21: strike chosen where assignment is acceptable and a good second-trade start.
 12. **(2026-12-01) 250-day MA as a support/context flag.** John cites it on S&P, TNA, DPST, META. Cheap to
    compute; advise-only.
+   +1 2026-12-02 S&P re-took its 200-day MA - he uses 200 and 250; the idea is "a long MA", not one length.
 13. **(2026-12-01) Do NOT adopt the "Blended Trade" (averaging down).** Conflicts with his own sizing lesson.
+14. **(2026-12-05) Small size split across several strikes (strike ladder).** John Dec-04: "go small, 5
+   contracts with different strikes". One data point; watch for repeats before considering it.

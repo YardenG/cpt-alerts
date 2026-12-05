@@ -1,20 +1,20 @@
-CPT weekly mindset - catch-up (Sep 17 -> Nov 30)
+CPT weekly mindset - week of 2026-12-05
 
-What John taught (11 weeks, 92 emails):
-- He called the sell-off early: Nasdaq failed to break its high 5 times, then rallies faded. New money needs extra downside.
-- His big lesson: SIZING. "Went too big on about 4 trades." No FOMO trades.
-- New structure: the Hedged ITM CC (buy a protective put, ~3 months). Less income, capped loss.
-- Shifting away from pure AI/Nasdaq: UDOW/UPRO (fell half as much), LABU, DPST/FAS, ELIL, DRAM. NVDL -> NVDX.
-- Strike picking: expected-move low + support + 1.2-1.5%/week. Not delta, not IV.
-- 250-day MA is his support line. Hands-off when a name is stretched into earnings.
+What John taught:
+- Market is calmer (VIX about 18, he calls 16-18 normal), but he does not trust it yet. The S&P got back to its 200-day average and could still drop to test the bottom again.
+- Trade smaller: "go small, 5 contracts with different strikes".
+- Favor the Dow, S&P and small caps (UPRO, adding TNA). Tech is too jumpy; TQQQ is "where all the near term risk is".
+- Pick a strike where getting the shares would be fine (METU $21 example).
 
 What changed in our view:
-- Top candidate: cut size in RISK-OFF. Our book lost big in the same few names (DPST/IREN/NAIL) with flat 10% sizing.
-- Add a "failed-resistance" warning to our regime read.
-- Consider adding UPRO/UDOW to our universe (your call).
+- More support for cutting trade size when the market is shaky. Still our top idea.
+- More support for adding a Dow or S&P fund to our list.
+- New idea to watch: split one small trade across a few strikes. Only one example so far.
 
 Where we disagree with John:
-- His "Blended Trade" (averaging down with 99-delta calls) - not for us; it adds size right after he admits being oversized.
+- He mentions an analyst price target for Meta. We do not use those.
+- He guesses the Nvidia news will fade. We do not trade on guesses.
+
+Paper book last priced: 2026-12-04
 
 All advice-only. Nothing in the engine changed.
-Full log: john-thinking-log.md (repo cpt-alerts)
