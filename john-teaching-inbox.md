@@ -6,6 +6,32 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-07 | FED WILL RAISE RATES THIS MONTH , THE STOCK MARKET HAS BAKED IT IN
+_john@cptdashboard.com - captured 2026-12-08_
+
+FED WILL RAISE RATES THIS MONTH , THE STOCK MARKET HAS BAKED IT IN
+The AI sell off has helped bake in this month's rate hike ... the Russell
+has held up well and I will be doing a trade ... you would have to think
+these depressed stocks and index's would catch a win sometime soon , and in
+fact did until the AI hangover continued with Nvidia's news ... knowing the
+Fed will raise rates and the Russell over reacting to the down side , thats
+what is suggesting the rate hike is priced into the stock market ... this
+AI thing distorts everything though.
+
+*TNA is in focus >* Looking to do something around the $50 strike ... just
+looking TNA for 4 days fell below that $50 strike and rallied above it and
+has held.
+
+Havent done anything yet, letting this market keep working out whether it
+wants to bounce off or continue to drift , the Nasdaq wants to recover but
+its hard with Tesla being down -$50 because of SpaceX merger news
+
+TNA will probably finish down -2% which if later in the day it does, maybe
+a Dec-18 $49 or $50... stay tuned.
+
+---
+
+
 ## 2026-12-04 | TECH JUST CAN NOT GET OUT OF ITS OWN WAY 😡 THE OTHERS MIGHT HAVE
 _john@cptdashboard.com - captured 2026-12-05_
 
