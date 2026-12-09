@@ -6,6 +6,47 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-08 | SELL OFF COULD BE NEAR ITS END > HISTORY IS ON OUR SIDE 🤔
+_john@cptdashboard.com - captured 2026-12-09_
+
+SELL OFF COULD BE NEAR ITS END > HISTORY IS ON OUR SIDE 🤔
+ (see image below)
+Late last year and into 2026 the markets corrected , the DOW fell -10% ...
+then the 'dead cat bounce' and then the retrace ... once the retrace was
+confirmed the buying came back ... just notice where were at now and with
+what HAS TO BE most of the crap thrown into the streets with Nvidia and CPI
+data (ie inflation and interest rate hikes) ... just keep an eye on this
+current pull back ... Fed speaks tomorrow (removing the worry) and Nvidia's
+report deadline (if they post it removes that worry) ... could be what's
+needed to move on from this correction ...
+
+👉 Im waiting and watching as the Fed will announce (most likely) an
+interest rate hike tomorrow but wall street will be looking for anything
+that suggests forward interest rate hikes in 2027 and how many. President
+Trump wants a rate cut but that will not happen as inflation is higher ...
+the real worry seems that the Fed does not have a full understanding as to
+why its moving higher ... they suspect that business's are passing on the
+tariff cost to consumers and as of now the consumer is willing to pay it.
+With inflation issues still hanging around and wage growth basically at a
+stand still ... it will be interesting how this new Fed Chairman navigates
+this coming year. What that means for me in the near time Im going to wait
+until Thrusday to do anything ...
+
+👉 Also Nvidia's report they postponed is due tomorrow ... the board is
+thinking about delaying it ... I suspect they will not as that would bring
+more pain. Thursday morning will be our tail tale if this market is going
+to rally off this bottom ... still focusing on TNA , Mag-7 monthly trades
+like META, Amazon and Apple as they are proving wall street will rotate to
+them and have ...
+
+Google is in focus as well.
+
+Stay tuned, almost did a TNA $47 for Dec-24th ... then the markets drifted
+further in today's action , so just on pause right now.
+
+---
+
+
 ## 2026-12-07 | FED WILL RAISE RATES THIS MONTH , THE STOCK MARKET HAS BAKED IT IN
 _john@cptdashboard.com - captured 2026-12-08_
 
