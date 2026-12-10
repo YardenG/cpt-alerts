@@ -6,6 +6,126 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-09 | MEMBERS QUESTION 👉 STOCK MARKET IS NOW OPEN FOR TRADING 23 HOURS
+_john@corepositiontrading.com - captured 2026-12-10_
+
+STOCK MARKET IS NOW OPEN FOR TRADING 23 HOURS, 5 DAYS A WEEK
+
+Members Question:
+With the stock market changing its hours to 23/5... how do you see that
+impacting trend analysis? Will the longer hours skew our daily chart trend
+lines and flags off recent lows/highs? Are charting services adjusting for
+this? No, I actually think this will be more like the extended-hours
+trading we've experienced in the past, and many of the same principles will
+still apply.
+
+👉 I could see significant events, such as earnings announcements or major
+economic news, generating more activity during overnight trading.
+Otherwise, much like Bitcoin, which trades 24/7, the market will simply
+continue to trade.
+
+💯 Keep in mind that much of the institutional money goes home at night.
+The regular market session will still open and close at the same time, and
+most equity options will continue to trade during regular market hours. I
+personally believe that many of the significant market movements we
+experience these days are driven by options trading.
+
+As for trend analysis, I don't anticipate a significant change in how we
+approach it. However, overnight trading could influence daily highs and
+lows, depending on how charting services incorporate extended-hours data. I
+would continue to focus primarily on regular-session price action, where we
+typically see the greatest volume and liquidity.
+
+👉 👉 *Tonight should provide a good example as Broadcom announces earnings
+after the market closes. It'll be interesting to see how much volatility we
+experience and how far into the night that volatility continues.*
+
+Overall, I don't see this significantly changing our approach to technical
+analysis or managing our trades.
+
+Hang in there, and great question!
+
+---
+
+## 2026-12-09 | ELI LILLY (using ELIL) – Monthly ITM Covered Call Strategy since July 20th
+_john@corepositiontrading.com - captured 2026-12-10_
+
+ELI LILLY (using ELIL) – Monthly ITM Covered Call Strategy since July 20th
+ (see image below)
+Looking at Eli Lilly as a potential monthly income trade, I went back to
+July 20th to
+*see how a roughly 5% in-the-money (ITM) covered call strategy would have
+performed using ELIL, the 2x leveraged Eli Lilly ETF.*
+July 20th – August 14th: ELIL was trading at $28.00. I would have selected
+either the $26.00 or $26.50 strike. On August 14th, ELIL closed at $29.40.
+*✅ Exiting Clean and Green!*
+
+August 14th – September 18th: I would have selected the $28.00 strike. On
+September 18th, ELIL closed at $27.50, finishing slightly below our strike.
+*▶️*  *Rolling using my cost basis*
+
+September 18th – October 16th: I would have continued with the $28.00
+strike. On October 16th, ELIL closed at $32.21.
+*✅ *  *Exiting Clean and Green!*
+
+October 16th – November 20th: Continuing with another monthly ITM covered
+call, ELIL finished at $36.41 on November 20th.
+*✅ *  *Exiting Clean and Green!*
+
+*The Takeaway 👇*
+
+The point of this exercise is to demonstrate the potential benefits of
+using a 5% ITM covered call strategy to generate monthly retirement income
+while providing some downside protection at entry.
+
+During this period, three of the four monthly trades would have finished
+above their respective assumed strikes, with the one that fell short
+recovering during the following monthly expiration cycle.
+
+We don't necessarily need the stock to move higher every month to generate
+income. By starting with an ITM covered call, we give ourselves some
+flexibility to absorb modest pullbacks while continuing to collect premiums.
+
+of course past preformance doesnt mean this will continue but I like it ...
+where its trading I would select a strike about -5% ITM or a cash secured
+put OTM.
+
+🤔 I currently have a Dec-18th $40 strike and will be doing a Jan 15th ...
+its a nice 'set it and forget it' feel trade for me. 🤞🙏
+
+---
+
+## 2026-12-09 | GOOGLE (GGLL) CHART > REVERSE HEAD AND SHOULDERS 📈 🙏🤔
+_john@ucptdashboard.com - captured 2026-12-10_
+
+GOOGLE (GGLL) CHART > REVERSE HEAD AND SHOULDERS 📈 🙏🤔
+*(see images below) *
+
+*Do you see what I see? 👇*
+
+A reverse head and shoulders is a bullish reversal chart pattern that
+typically develops near the bottom of a downtrend. It suggests that selling
+pressure is weakening, buyers are gaining control, and the stock could be
+preparing to reverse direction and move higher.
+
+*👉 Why is this interesting for covered call / cash secured put traders*
+When looking for a favorable entry into a covered call position, an inverse
+head and shoulders pattern developing near the bottom of the Keltner
+Channel could be an encouraging sign that the stock is establishing a
+bottom and preparing for a recovery.
+
+*The key takeaway: *A traditional head and shoulders pattern signals a
+potential bearish reversal, whereas a reverse head and shoulders pattern
+signals a potential bullish reversal.
+
+Remember, the pattern is not considered confirmed until the stock breaks
+above the neckline, and even confirmed breakouts can fail.
+
+*🤔  GGLL's chart as of today, Dec-9th 👇*
+
+---
+
+
 ## 2026-12-08 | SELL OFF COULD BE NEAR ITS END > HISTORY IS ON OUR SIDE 🤔
 _john@cptdashboard.com - captured 2026-12-09_
 
