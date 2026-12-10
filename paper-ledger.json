@@ -695,11 +695,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 46.5,
-        "exp": "Dec-14",
-        "exp_ts": 1797206400,
-        "sold": 2.35,
-        "cycle_opened": "2026-12-07",
+        "strike": 44.0,
+        "exp": "Dec-16",
+        "exp_ts": 1797379200,
+        "sold": 2.01,
+        "cycle_opened": "2026-12-10",
         "cost_cc_bid": 1.47
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -868,6 +868,17 @@
           "coc": 0.0,
           "days": 3,
           "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-10",
+          "strike": 46.5,
+          "sold": 2.35,
+          "buyback": 2.71,
+          "income_ps": 0.0,
+          "income_usd": 0.0,
+          "coc": 0.0,
+          "days": 3,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
       "premium_banked": 12170.0,
@@ -915,11 +926,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 10.0,
-        "exp": "Dec-11",
-        "exp_ts": 1796947200,
-        "sold": 0.77,
-        "cycle_opened": "2026-12-07",
+        "strike": 9.5,
+        "exp": "Dec-18",
+        "exp_ts": 1797552000,
+        "sold": 0.73,
+        "cycle_opened": "2026-12-10",
         "cost_cc_bid": 0.95
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1066,9 +1077,20 @@
           "coc": 0.0,
           "days": 6,
           "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-10",
+          "strike": 10.0,
+          "sold": 0.77,
+          "buyback": 0.64,
+          "income_ps": 0.14,
+          "income_usd": 135.0,
+          "coc": 1.35,
+          "days": 3,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": 4540.0,
+      "premium_banked": 4675.0,
       "events": [
         {
           "date": "2026-08-19",
@@ -2523,7 +2545,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-09",
+    "last_marked": "2026-12-10",
     "last_digest_week": "2026-W49"
   }
 }
