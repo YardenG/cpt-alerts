@@ -6,6 +6,36 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-11 | ETF DISTRIBUTIONS ARE NOT 'DIVIDENDS'🚨🚨🚨
+_john@cptdashboard.com - captured 2026-12-11_
+
+ETF DISTRIBUTIONS *ARE NOT* 'DIVIDENDS'🚨🚨🚨
+Important Update: Year-End ETF Cash Distributions
+
+This is something we often see toward the end of the calendar year. ETF
+companies distribute accumulated realized capital gains to shareholders,
+which may appear as a dividend or cash distribution in your brokerage
+account.
+
+*👉 However, this distribution does not create additional wealth.* The
+ETF's share price and NAV are adjusted downward to reflect the
+distribution. In the case of a qualifying special distribution, the OCC
+also adjusts the option strike prices accordingly.
+
+👉 For those of us using the long call spread or 99 Delta trade, these
+adjustments are designed to preserve the economic value of our existing
+positions. Our spread width and net intrinsic value remain unchanged,
+assuming no other market movement.
+
+What appears to be additional income in our brokerage accounts should not
+automatically be counted as additional trading profit.
+
+See the information below, as I discussed this topic extensively with
+ChatGPT to help clarify exactly how these adjustments work.
+
+---
+
+
 ## 2026-12-09 | MEMBERS QUESTION 👉 STOCK MARKET IS NOW OPEN FOR TRADING 23 HOURS
 _john@corepositiontrading.com - captured 2026-12-10_
 
