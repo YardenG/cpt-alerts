@@ -392,11 +392,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 90.0,
+        "strike": 80.0,
         "exp": "Dec-18",
         "exp_ts": 1797552000,
-        "sold": 3.2,
-        "cycle_opened": "2026-12-08"
+        "sold": 3.1,
+        "cycle_opened": "2026-12-11"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -641,9 +641,20 @@
           "coc": 1.6,
           "days": 1,
           "reason": "expired OTM"
+        },
+        {
+          "closed": "2026-12-11",
+          "strike": 90.0,
+          "sold": 3.2,
+          "buyback": 0.55,
+          "income_ps": 2.65,
+          "income_usd": 2650.0,
+          "coc": 18.79,
+          "days": 3,
+          "reason": "-50% rule"
         }
       ],
-      "premium_banked": 31650.0,
+      "premium_banked": 34300.0,
       "events": [],
       "long_roll_realized": -55130.0,
       "long_rolls": [
@@ -2068,11 +2079,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 13.5,
+        "strike": 12.5,
         "exp": "Dec-18",
         "exp_ts": 1797552000,
-        "sold": 1.15,
-        "cycle_opened": "2026-12-08"
+        "sold": 0.9,
+        "cycle_opened": "2026-12-11"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -2251,9 +2262,20 @@
           "coc": 0.43,
           "days": 1,
           "reason": "expired OTM"
+        },
+        {
+          "closed": "2026-12-11",
+          "strike": 13.5,
+          "sold": 1.15,
+          "buyback": 0.52,
+          "income_ps": 0.63,
+          "income_usd": 635.0,
+          "coc": 5.47,
+          "days": 3,
+          "reason": "-50% rule"
         }
       ],
-      "premium_banked": 15005.0,
+      "premium_banked": 15640.0,
       "events": [],
       "closed": null,
       "long_roll_realized": -28810.0,
@@ -2545,7 +2567,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-10",
-    "last_digest_week": "2026-W49"
+    "last_marked": "2026-12-11",
+    "last_digest_week": "2026-W50"
   }
 }
