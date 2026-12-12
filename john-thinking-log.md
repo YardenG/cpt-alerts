@@ -1,5 +1,5 @@
 # John's Thinking Log - situational-awareness & discretionary reasoning
-<!-- distilled-through: 2026-12-04 -->
+<!-- distilled-through: 2026-12-11 -->
 
 Our system has a mechanical gate (pos/RSI) + a deterministic context layer (`cpt_context.py`: regime,
 sector, earnings, seasonality). This log captures John's QUALITATIVE reasoning from his real emails -
@@ -325,6 +325,63 @@ YouTube stub, Dec-03 travel notice (its only content: "staying the course", roll
   TRADE" rule: +1 for signal #11. We DISAGREE with leaning on analyst price targets; our engine does not
   use them and should not start. Engine impact: nothing.
 
+## 2026-12-12 - weekly pass (6 emails read, 0 skipped)
+
+Read in full: Dec-07 "Fed will raise rates this month", Dec-08 "Sell off could be near its end", Dec-09
+23-hour trading members Q, Dec-09 ELIL monthly ITM CC look-back, Dec-09 GGLL reverse head and shoulders,
+Dec-11 "ETF distributions are not dividends". No stubs or admin this week.
+
+### A. Waiting for the big events to pass before entering (Dec 7, Dec 8)
+- Dec 7: "The AI sell off has helped bake in this month's rate hike"; TNA "for 4 days fell below that $50
+  strike and rallied above it and has held" -> looking at "a Dec-18 $49 or $50", but "Havent done anything
+  yet".
+- Dec 8: Fed decision and the postponed Nvidia report both due the next day; "Im going to wait until
+  Thrusday to do anything"; "almost did a TNA $47 for Dec-24th ... then the markets drifted further ... so
+  just on pause right now". Focus stays "TNA , Mag-7 monthly trades like META, Amazon and Apple", plus Google.
+- **Our view:** agree with the behaviour, not the forecasts. "Sell off could be near its end" and "the Fed
+  will raise rates" are his calls; we do not trade calls. The useful part is the habit: when a known big
+  event (Fed day, a key report) is one day away, he holds off new entries and lets it pass. Our context
+  layer checks earnings dates but has no macro-event calendar (no Fed/CPI days). New candidate, signal #15.
+  The TNA "$50 held for 4 days" is the same support-strike idea as signal #11 (+1). Russell/TNA focus is
+  more evidence for signal #10.
+
+### B. ELIL: a look-back at a ~5% ITM monthly covered call (Dec 9)
+- He replays July 20 to Nov 20 on ELIL: four monthly trades, "three of the four monthly trades would have
+  finished above their respective assumed strikes, with the one that fell short recovering during the
+  following monthly expiration cycle" (Sep 18 close $27.50 vs the $28 strike, then $32.21 in Oct).
+- Rule of thumb now stated as a fixed number: "I would select a strike about -5% ITM or a cash secured put
+  OTM". He holds a Dec-18 $40 and plans a Jan-15; "a nice 'set it and forget it' feel trade". He adds
+  himself: "past preformance doesnt mean this will continue".
+- **Our view:** not enough evidence. Four trades, on a name that went from about $28 to $36 in the window,
+  picked after the fact. Any ITM covered call looks good in a rising stock; this does not test a falling
+  one. It is a teaching example, not proof. The "about 5% ITM" number is a simpler rule than his Oct
+  expected-move method (signal #11) - noted as another data point on how he picks the strike. Monthly
+  holds instead of weekly is a tension with his 1.2-1.5%/week target; we keep our current cadence.
+
+### C. GGLL: reverse head and shoulders near the Keltner bottom (Dec 9)
+- A reverse head and shoulders "developing near the bottom of the Keltner Channel could be an encouraging
+  sign that the stock is establishing a bottom". He caveats it: "not considered confirmed until the stock
+  breaks above the neckline, and even confirmed breakouts can fail."
+- **Our view:** not enough evidence, and we do not plan to code it. Chart patterns are hard to define
+  without hindsight. What it does confirm is the place he looks: the KC bottom, the same zone our gate
+  already uses (signal #2). Engine impact: nothing.
+
+### D. Year-end ETF payouts are not extra profit (Dec 11)
+- "this distribution does not create additional wealth. The ETF's share price and NAV are adjusted
+  downward"; for a qualifying special distribution "the OCC also adjusts the option strike prices"; for
+  the 99-delta trade "spread width and net intrinsic value remain unchanged"; "should not automatically be
+  counted as additional trading profit."
+- **Our view:** agree - this is plain mechanics, not opinion. It matters for OUR paper book: if a held ETF
+  pays a large year-end distribution, the price drops overnight while an adjusted option strike may not
+  show up correctly in our price feed. That could book a fake loss (or fake gain) that is really just the
+  payout. The code has no handling for distributions today. Candidate desk check, signal #16: in late Dec,
+  compare any overnight drop in a held name against announced distributions before trusting the mark.
+
+### E. 23-hour trading (Dec 9)
+- Duplicate of 2026-12-01 K (overnight trading, no impact). He adds "most equity options will continue to
+  trade during regular market hours" and to "focus primarily on regular-session price action". Agree; our
+  engine uses regular-session closes. Nothing to change.
+
 ### RUNNING LEARNING SIGNAL (advise-only - do NOT wire without Yarden's ok; updated each week)
 1. **The catalyst-classification gap.** John's biggest edge over our mechanical gate = judging a dip as
    *profit-taking (buyable)* vs *fundamental break (avoid)*. Our gate can't see this. Candidate: extend
@@ -333,8 +390,10 @@ YouTube stub, Dec-03 travel notice (its only content: "staying the course", roll
    argument yet for that deferred layer. Still advise-only; watch for more instances first.
    +1 2026-12-04 MSFT "AI ghost": he doubts the fear but still waits rather than buying - his read
    gates caution more than entries.
+   +1 2026-12-07/08 waits out Fed day + Nvidia report before any TNA entry - again caution, not buying.
 2. **Confirmations (already in our engine, now validated by John's own words):** entry at/around the KC
    MID; broad-market regime as backdrop; the limit-order-at-the-number exit discipline.
+   +1 2026-12-09 GGLL: still looks for bottoms "near the bottom of the Keltner Channel".
 3. **(2026-08-15) Long-call/short-call expiry offset.** John says he now buys the 99-delta long call
    ~2-3 weeks past the covered-call expiration as standard practice, not just when rolling underwater -
    a deliberate management buffer. Check whether `cpt_legs.py` matches this offset; if not, candidate
@@ -363,12 +422,22 @@ YouTube stub, Dec-03 travel notice (its only content: "staying the course", roll
 10. **(2026-12-01) Universe: add a Dow/S&P vehicle (UDOW/UPRO).** They fell ~half as much as the Nasdaq
    in all 3 recent corrections; John is shifting there + LABU/DPST/FAS/ELIL + DRAM. Yarden's call.
    +1 2026-12-02/04 keeping UPRO, adding TNA, avoiding TQQQ; Dow/S&P "held up" again.
+   +1 2026-12-07/08 TNA (Russell) is his main focus; "the Russell has held up well".
 11. **(2026-12-01) ITM strike = expected-move lower bound + support + >=1.2-1.5%/wk.** Not delta, not IV.
    Check strategy_pick against this (desk task).
    +1 2026-12-01 METU $21: strike chosen where assignment is acceptable and a good second-trade start.
+   +1 2026-12-07 TNA $50: strike where price "fell below ... and rallied above it and has held" 4 days.
+   Mixed 2026-12-09 ELIL: now quotes a flat "about -5% ITM" rule instead of the expected-move method;
+   his 4-trade look-back is hindsight in a rising name - not evidence for either method.
 12. **(2026-12-01) 250-day MA as a support/context flag.** John cites it on S&P, TNA, DPST, META. Cheap to
    compute; advise-only.
    +1 2026-12-02 S&P re-took its 200-day MA - he uses 200 and 250; the idea is "a long MA", not one length.
 13. **(2026-12-01) Do NOT adopt the "Blended Trade" (averaging down).** Conflicts with his own sizing lesson.
 14. **(2026-12-05) Small size split across several strikes (strike ladder).** John Dec-04: "go small, 5
    contracts with different strikes". One data point; watch for repeats before considering it.
+15. **(2026-12-12) Hold new entries the day before a big macro event.** John Dec-07/08 paused TNA until the
+   Fed decision and the Nvidia report had passed. cpt_context has earnings dates but no Fed/CPI calendar.
+   Two emails, same week; watch for repeats. Advise-only.
+16. **(2026-12-12) Year-end ETF distributions can distort our paper marks.** Price drops by the payout and
+   the OCC may adjust strikes. No distribution handling in code. Desk check in late Dec before trusting a
+   sudden overnight P&L move on a held ETF. Advise-only.
