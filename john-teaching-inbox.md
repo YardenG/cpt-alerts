@@ -6,6 +6,52 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-11 | MEMBERS VIDEO | TNA ROLL / STRIKE SELECTION / SGOV / SPYI 🤔
+_john@corepositiontrading.com - captured 2026-12-12_
+
+MEMBERS VIDEO
+- TNA ROLL / STRIKE SELECTION / SGOV / SPYI 🤔
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+PHONE App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/5fO962PWcr4>
+
+---
+
+## 2026-12-11 | 🤔 USING THE EXPECTED STOCK MOVE CALCULATOR FOR CASH SECURED PUTS
+_john@cptdashboard.com - captured 2026-12-12_
+
+🤔 USING THE EXPECTED STOCK MOVE CALCULATOR FOR CASH SECURED PUTS
+*The Expected Stock Move Calculator* (download link
+<https://docs.google.com/spreadsheets/d/1uGdP2OgzvsO5IQZscmSYqKh2tSFmO1uelXKkyK_hjfk/edit?usp=sharing>)
+👈 is a valuable tool when selecting strike prices for Out-of-the-Money
+(OTM) Covered Calls and Out-of-the-Money (OTM) Cash-Secured Puts.
+
+By using the stock's current price, At-the-Money Implied Volatility (ATM
+IV) and the number of days until expiration, the calculator estimates the
+stock's potential trading range over the selected timeframe.
+
+*Using TNA as an example:*
+Current stock price: $46.46
+Implied Volatility: 69.80%
+Days until expiration: 7
+Expected stock move: ±$4.49 (9.67%)
+*👉 Lower expected price: $41.97 👈*
+Upper expected price: $50.95
+
+*🔴 OTM Cash-Secured Puts (CSP)*
+
+When selling an OTM Cash-Secured Put, selecting a strike price at or below
+the lower expected price of $41.97 provides an additional downside cushion
+and a more favorable probability of avoiding assignment.
+
+🚨 If you have not used it before , it works for OTM Covered Call strike
+prices as well which can be great for selecting a strike price OTM where
+you want some stock move as well as covered call premium.
+
+---
+
+
 ## 2026-12-11 | ETF DISTRIBUTIONS ARE NOT 'DIVIDENDS'🚨🚨🚨
 _john@cptdashboard.com - captured 2026-12-11_
 
