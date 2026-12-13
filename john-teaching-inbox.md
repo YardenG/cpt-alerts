@@ -6,6 +6,23 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-12 | 👇 NEW PHONE AND DESKTOP APPS COMING 👇
+_john@corepositiontrading.com - captured 2026-12-13_
+
+NEW PHONE AND DESKTOP APPS COMING 👉💯
+Just wanted to share this; I'm in the beginning stages of updating most
+everything to be even more mobile friendly.
+
+*The CPT Expected Stock Move Calculator* will be the first to be deployed
+for members and will be released soon once my web server is updated.
+
+The CPT Phone App is also getting updated.
+
+Stay tuned 👇
+
+---
+
+
 ## 2026-12-11 | MEMBERS VIDEO | TNA ROLL / STRIKE SELECTION / SGOV / SPYI 🤔
 _john@corepositiontrading.com - captured 2026-12-12_
 
