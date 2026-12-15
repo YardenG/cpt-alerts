@@ -6,6 +6,60 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-15 | THE UPDATE CPT PHONE APP IS AVAILABLE 🤩
+_john@cptdashboard.com - captured 2026-12-15_
+
+THE UPDATE CPT PHONE APP IS AVAILABLE 🤩
+I'm excited to announce the early access release of our new CPT Dashboard
+Mobile App! > You can now access *Real Trades, Member Videos, Masterclass
+Videos, Calculators and Coming Events* directly from your phone, tablet or
+desktop.
+
+*👉 Access the new CPT App here:*
+https://app.cptdashboard.com
+
+Simply enter your registered membership email address and you will receive
+a six-digit login PIN.
+
+We're continuing to develop additional features, including automatic push
+notifications.
+
+Our existing Glide App will remain fully operational during this transition.
+
+Enjoy the new CPT App, and please feel free to share your feedback! ... log
+in , place in the email you use for all of my email updates (your
+membership email) and then use the PIN to enter.
+
+*👉 Access the new CPT App here:*
+https://app.cptdashboard.com
+
+🙏 Hope you like it ... notice the Coming Events ... this will be reserved
+for future (coming soon) Zoom calls for members 👍
+
+---
+
+## 2026-12-14 | 🤔 S&P 500 RE-TRACED TO NEAR TERM SUPPORT 🙏
+_john@cptdashboard.com - captured 2026-12-15_
+
+🤔 S&P 500 RE-TRACED TO NEAR TERM SUPPORT 🙏
+It's called a 'dead cat bounce' ... and what we are seeing is text book
+wall street ... the tap the bottom, the DCB happens and then re-trace
+before buyers come back ... we will see. I'm sending this email to show the
+very distinct line of near term support the S&P 500 held today ... the
+worse of the worse its bottom is -12% ... it will be incredibly interesting
+and stressful
+
+I'm watching and waiting , if I take any action its small ... my luck can
+be defined in the recent FAS trade ... FAS has held up (yes, down) but it
+seemed to have its worse days behind it ... , oh no, then its slips past my
+$140 strike and sometimes you just throw your hands up ... 🙏 were all
+literally swimming uphill right now
+
+We need Santa to come to wall street , like Now! 👈💯
+
+---
+
+
 ## 2026-12-12 | 👇 NEW PHONE AND DESKTOP APPS COMING 👇
 _john@corepositiontrading.com - captured 2026-12-13_
 
