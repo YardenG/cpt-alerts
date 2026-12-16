@@ -750,11 +750,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 44.0,
-        "exp": "Dec-16",
-        "exp_ts": 1797379200,
-        "sold": 2.01,
-        "cycle_opened": "2026-12-10",
+        "strike": 45.5,
+        "exp": "Dec-23",
+        "exp_ts": 1797984000,
+        "sold": 2.16,
+        "cycle_opened": "2026-12-16",
         "cost_cc_bid": 1.47
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -934,9 +934,20 @@
           "coc": 0.0,
           "days": 3,
           "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-16",
+          "strike": 44.0,
+          "sold": 2.01,
+          "buyback": 0,
+          "income_ps": 2.01,
+          "income_usd": 2010.0,
+          "coc": 4.57,
+          "days": 6,
+          "reason": "CSP expired OTM"
         }
       ],
-      "premium_banked": 12170.0,
+      "premium_banked": 14180.0,
       "events": [
         {
           "date": "2026-08-18",
@@ -1528,11 +1539,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 33.0,
+        "strike": 32.0,
         "exp": "Dec-18",
         "exp_ts": 1797552000,
-        "sold": 1.37,
-        "cycle_opened": "2026-12-14",
+        "sold": 0.86,
+        "cycle_opened": "2026-12-16",
         "cost_cc_bid": 1.0
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1601,6 +1612,17 @@
           "income_usd": 0.0,
           "coc": 0.0,
           "days": 13,
+          "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-16",
+          "strike": 33.0,
+          "sold": 1.37,
+          "buyback": 1.37,
+          "income_ps": 0.0,
+          "income_usd": 0.0,
+          "coc": 0.0,
+          "days": 2,
           "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
@@ -2721,7 +2743,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-15",
+    "last_marked": "2026-12-16",
     "last_digest_week": "2026-W50"
   }
 }
