@@ -6,6 +6,43 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-15 | MEMBERS VIDEO | MAG-7 / MARKETS UPDATE - DEC 15TH 2026
+_john@corepositiontrading.com - captured 2026-12-16_
+
+MEMBERS VIDEO
+- MAG-7 / MARKETS UPDATE - DEC 15TH 2026
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+🚨 New CPT Phone App <https://app.cptdashboard.com/> (or Desktop)
+Old Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/Ctv3TqBMgAQ>
+
+---
+
+## 2026-12-15 | TNA TRADE IN FOCUS > USING THE $40 STRIKE FOR (31) DAYS 🤔
+_john@cptdashboard.com - captured 2026-12-16_
+
+TNA TRADE IN FOCUS > USING THE $40 STRIKE FOR (31) DAYS 🤔
+TNA is trading near its recent bottom.
+
+If I needed a trade to generate some cash flow I would consider this:
+
+$40 strike Cash Secured Put , Premium would be about $1.75 a share and were
+I  assigned the shares (*or having to keep a 99 Delta position open*) this
+trade pays this 👇 and should have a good starting point for my second
+trade if needed.
+
+*Take 4.38% and divide by 5 weeks , that would render 0.88% a week*
+
+Sorta, set it and forget it for a good 31 days , maybe let these winds of a
+correction blow over 🙏🙏🙏 I know it isnt much , but Im trying to find
+ways during this down time ... awful time.
+
+See the attached chart/trade setup below 👇
+
+---
+
+
 ## 2026-12-15 | THE UPDATE CPT PHONE APP IS AVAILABLE 🤩
 _john@cptdashboard.com - captured 2026-12-15_
 
