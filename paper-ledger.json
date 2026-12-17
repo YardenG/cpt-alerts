@@ -26,11 +26,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 26.0,
+        "strike": 25.0,
         "exp": "Dec-24",
         "exp_ts": 1798070400,
-        "sold": 1.15,
-        "cycle_opened": "2026-12-15"
+        "sold": 0.2,
+        "cycle_opened": "2026-12-17"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -286,9 +286,20 @@
           "coc": 5.71,
           "days": 1,
           "reason": "expired OTM"
+        },
+        {
+          "closed": "2026-12-17",
+          "strike": 26.0,
+          "sold": 1.15,
+          "buyback": 0.43,
+          "income_ps": 0.72,
+          "income_usd": 725.0,
+          "coc": 6.9,
+          "days": 2,
+          "reason": "-50% rule"
         }
       ],
-      "premium_banked": 14825.0,
+      "premium_banked": 15550.0,
       "events": [],
       "long_roll_realized": -14528.0,
       "long_rolls": [
@@ -2743,7 +2754,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-16",
+    "last_marked": "2026-12-17",
     "last_digest_week": "2026-W50"
   }
 }
