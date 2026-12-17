@@ -6,6 +6,81 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-16 | NOTHING SEEMS GOOD NOW 😡 BUT SHOULD A RECOVERY HAPPEN 🤔
+_john@corepositiontrading.com - captured 2026-12-17_
+
+NOTHING SEEMS GOOD NOW 😡 BUT SHOULD A RECOVERY HAPPEN 🤔
+Both the Financials and Regional Banks have been hit ... in the case of the
+Regional Banks its even more of a hit considering the Fed's decision to
+continue to rate hike (bad) and the added fears that they are more
+vulnerable to AI hacks (bad) ... they have had there worse month ever ...
+and it doesnt help that the markets in general are in correction (bad) ...
+so looking at the Financials , which offer a selection of more profitable
+companies with earnings upside and have growth ... many are trading where
+you hear Wall Street saying they are adding down here ... the ETF XLF
+provides exposure across many huge financial companies as well as the
+largest of banks ... and many are trading at there 52 week lows ...
+
+Every chart looks wrecked ... tech will be very hit or miss ... the
+financials are something I'm thinking about ...
+
+My FAS position ($140 strike) will need rolled as it too is under water 😡
+
+🤔 *Thinking out loud* ... if I'm in a position that is down and I like
+something else or even want single stock exposure thinking a single stock
+might recover quickier than an ETF might , no pride lost ... if I rotate
+from one to the other I carry my cost basis to the new investment *(ie:
+carrying the loss over) 👈 *
+
+*Its a mindset* ... moving from say, DPST to FAS is a mindset and an action
+(based on what I'm thinking above) that gives me hope ... and sometimes
+hope is what we need most in this market.
+
+*Just my thoughts 🙏*
+
+*I would go to chatGPT or whichever AI you use* and run some 'compare'
+searches ... ask chat to compare DPST or FAS and ask it the question you
+would ask anyone ... which has more exposure to this ... of the top 10
+holdings, display there recent earnings results , so on.
+
+Right now , trade small , try *not* to have FOMO ... also I've come to
+accept the fact that were in a bear market and with a Fed that is raising
+rates ... its going to feel like swimming uphill ... taking one step at a
+time , staying the course. 🙏
+
+---
+
+## 2026-12-16 | AMAZON (USING AMZU) HAS SHOWN THIS INCREDIBLE STRENGHT
+_john@ucptdashboard.com - captured 2026-12-17_
+
+AMAZON (USING AMZU) HAS SHOWN THIS INCREDIBLE STRENGHT
+When I say 'strength' Im really saying 'resilience' in a markets that is
+correcting ... it would seem there is 'no way' this company with its high
+cap-ex spending and AI exposure should be anywhere near normal trading ...
+yet there it is ... my AMZU $31 and $30 strikes have held and will close
+profitable , I will be using AMZU for a Jan-15th trade ... a 30 day trade
+but one I feel good with.
+
+Note: AMZU did not send out its late year distribution yet , so strike
+prices might be adjusted
+
+---
+
+## 2026-12-16 | MEMBERS VIDEO | MARKET TALK - FINANCIALS , S&P , APPLE , DOW - DEC 15 2026
+_john@ucptdashboard.com - captured 2026-12-17_
+
+MEMBERS VIDEO
+- MARKET TALK - FINANCIALS , S&P , APPLE , DOW - DEC 15 2026
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/PQOo-6z-xmo>
+
+---
+
+
 ## 2026-12-15 | MEMBERS VIDEO | MAG-7 / MARKETS UPDATE - DEC 15TH 2026
 _john@corepositiontrading.com - captured 2026-12-16_
 
