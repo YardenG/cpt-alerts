@@ -6,6 +6,72 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-17 | 🚨 EARNINGS CALENDAR FOR THE MAG-7 > THE IV CRUSH TRADE 🤔
+_john@corepositiontrading.com - captured 2026-12-18_
+
+🚨 EARNINGS CALENDAR FOR THE MAG-7 > THE IV CRUSH TRADE 🤔
+
+ > The IV Crush trade example with Micron (MU) below
+One of the Golden Rules of selling premium is to avoid a companies earnings
+report ... its the companies most volitile moments minus market condition
+like recently - Here are the expected dates for the Mag-7 , please calendar
+them and place your trades cordingly - Google snapped me *OFF *this past
+time and I will try like heck to NOT do that again.
+
+*EXPECTED EARNINGS DATES — JAN/FEB 2027*
+
+👉 Meta Platforms      Jan-27
+👉 Microsoft                Jan-27
+👉 Apple                       Jan-28
+👉 Amazon                   Feb-04
+👉 Google                    Feb-03
+👉 Eli Lilly                     Feb-03
+👉 NVIDIA                    Feb-24
+
+*THE ONLY TRADE* I think I'm willing to do near earnings is the DEEP OTM
+Cash Secured Put using the Expected Stock Move Calculator for a short term
+premium trade ... check Mircon (MU) as an example ... at the close had you
+dialed up the ESM for tomorrow's expire , you would have placed the $785
+strike OTM CSP and collected $5.67 a share ... just an example , not
+suggesting anyone do this on ANY stock you are not trading or comfortable
+trading ... this is considered an* 'IV crush'* trade where you collect the
+big pre earnings premium , select the bottom of the expected move range and
+hope the stock, should it FALL ... falls to that number ($786) then through
+out the trading day as time decay starts taking hold your $5.67 in
+extrinsic value starts to fall and fall ... buying back and taking
+advantage of that IV crush. ... MU is now DOWN -$40 to $820 ... could it
+fall to $785 ... it sure could but if not, you would buy back this entire
+$5.67 rather quickly tomorrow morning.
+
+*My Google disaster last earnings 👇😡*
+
+---
+
+## 2026-12-17 | 🍎 APPLE IS IN FOCUS > TOMORROW I WILL USE AAPU FOR A JAN-15 TRADE
+_john@corepositiontrading.com - captured 2026-12-18_
+
+🍎 APPLE IS IN FOCUS > TOMORROW I WILL USE AAPU FOR A JAN-15 TRADE
+I believe Apple has once again proven why it deserves to be called the:
+
+*“The King of Wall Street”*
+
+Throughout this entire recent AI washout and broader stock market
+correction, Apple remained relatively resilient, only coming under
+meaningful selling pressure last week — *that gives me confidence.*
+
+I've said it all year, and I'll continue to say it:
+
+*“When Apple trades at support, I need to get involved.”*
+
+Tomorrow, I plan to do exactly that using AAPU for a Jan-15 expiration trade
+
+'Set it and Forget it' monthly income trade 🙏
+
+*👉 👉 Stay tuned!  💯*
+
+---
+
+
 ## 2026-12-16 | NOTHING SEEMS GOOD NOW 😡 BUT SHOULD A RECOVERY HAPPEN 🤔
 _john@corepositiontrading.com - captured 2026-12-17_
 
