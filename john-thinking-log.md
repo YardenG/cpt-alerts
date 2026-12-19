@@ -1,5 +1,5 @@
 # John's Thinking Log - situational-awareness & discretionary reasoning
-<!-- distilled-through: 2026-12-11 -->
+<!-- distilled-through: 2026-12-18 -->
 
 Our system has a mechanical gate (pos/RSI) + a deterministic context layer (`cpt_context.py`: regime,
 sector, earnings, seasonality). This log captures John's QUALITATIVE reasoning from his real emails -
@@ -382,6 +382,64 @@ Dec-11 "ETF distributions are not dividends". No stubs or admin this week.
   trade during regular market hours" and to "focus primarily on regular-session price action". Agree; our
   engine uses regular-session closes. Nothing to change.
 
+## 2026-12-19 - weekly pass (6 emails read, 6 skipped)
+
+Read in full: Dec-14 S&P re-traced to support, Dec-15 TNA $40 strike, Dec-16 Amazon (AMZU) strength,
+Dec-16 "Nothing seems good now", Dec-17 Apple/AAPU Jan-15, Dec-17 Mag-7 earnings calendar / IV crush.
+Skipped: 4 members-video stubs (Dec-15 Mag-7 update, Dec-16 market talk, Dec-18 GGLL long roll, Dec-18
+"Trading with a net - buying a protective put"), 2 admin (Dec-12 apps coming, Dec-15 new phone app).
+The protective-put video title fits signal #9, but there is no text, so nothing is drawn from it.
+
+### A. Earnings: back to "avoid", with one exception (Dec 17)
+- "One of the Golden Rules of selling premium is to avoid a companies earnings report". He lists expected
+  dates (Meta + Microsoft Jan-27, Apple Jan-28, Google + Eli Lilly Feb-03, Amazon Feb-04, NVIDIA Feb-24)
+  and admits "Google snapped me *OFF* this past time and I will try like heck to NOT do that again."
+- The only earnings trade he would do: a deep OTM cash-secured put at the bottom of the Expected Stock
+  Move range, held one day, to collect the pre-earnings premium and buy it back after the "IV crush".
+  Example MU: "$785 strike OTM CSP and collected $5.67 a share"; "not suggesting anyone do this".
+- **Our view:** agree on the rule. This is the strongest evidence yet AGAINST softening our "earnings-soon
+  = avoid" flag (signal #5): his own Google loss is the lesson. We DISAGREE with adding the IV-crush trade:
+  it is a one-day bet on a single stock outside our universe, and one example with no result is not
+  evidence. Small desk task: compare his Mag-7 dates with the dates `cpt_context` already holds.
+
+### B. Picking names that hold up in a falling market (Dec 16, Dec 17)
+- AMZU: "'resilience' in a markets that is correcting"; "my AMZU $31 and $30 strikes have held and will
+  close profitable"; next a Jan-15, 30-day trade.
+- Apple: "remained relatively resilient"; "When Apple trades at support, I need to get involved"; plans
+  an AAPU Jan-15 "'Set it and Forget it' monthly income trade". (Jan-15 expiry is before Apple's Jan-28
+  earnings - consistent with A.)
+- **Our view:** partly agree. Preferring names that fell less than the market in a correction is a clear,
+  checkable idea, and Dec-05 C already showed him leaning this way. But his examples are the winners he
+  chose to mention; FAS (below) was also a "held up" pick and is now under water. New candidate signal #17,
+  watch only. AMZU note "did not send out its late year distribution yet, so strike prices might be
+  adjusted" is +1 for signal #16.
+
+### C. Rotating a losing position and carrying the loss (Dec 16)
+- Financials and regional banks "have had there worse month ever"; "My FAS position ($140 strike) will
+  need rolled as it too is under water". Idea: move from a losing name to another (e.g. DPST to FAS) and
+  "carry my cost basis to the new investment (ie: carrying the loss over)"; "no pride lost"; "sometimes
+  hope is what we need most in this market." Also: ask an AI tool to compare the two ETFs' holdings.
+- **Our view:** carrying the cost basis is honest bookkeeping (same idea as signal #4), and fine. We
+  DISAGREE with rotating because it "gives me hope": a switch should need the same entry test as a fresh
+  trade, otherwise it becomes averaging down by another name (signal #13). Not for our engine. Also note
+  FAS was his financials "safe haven" pick from Nov - this week it is not one (evidence against the
+  financials part of signal #10; the Dow/S&P part is untouched).
+
+### D. TNA $40 CSP for 31 days - lower pay, longer hold (Dec 15)
+- "TNA is trading near its recent bottom"; $40 strike CSP, "Premium would be about $1.75 a share";
+  "Take 4.38% and divide by 5 weeks , that would render 0.88% a week"; "I know it isnt much".
+- **Our view:** the strike logic (near the bottom, OK if assigned, good second trade) duplicates signal #11
+  (+1). Worth noting: 0.88%/week is below his own 1.2-1.5%/week target, and three of this week's ideas
+  (TNA, AMZU, AAPU) are ~30-day trades. In a bad market he takes less pay and holds longer. Not enough
+  evidence that this works better; we keep our cadence. Nothing to change.
+
+### E. Market read and mood (Dec 14, Dec 16)
+- "It's called a 'dead cat bounce'"; S&P held "near term support"; "worse of the worse its bottom is
+  -12%"; "if I take any action its small"; "were in a bear market and with a Fed that is raising rates";
+  "trade small , try *not* to have FOMO".
+- **Our view:** the bounce and bottom calls are forecasts, which we do not trade. The habit - small size,
+  few actions in a bear market - is +1 for signal #8. Duplicates 2026-12-01 K and 2026-12-05 B otherwise.
+
 ### RUNNING LEARNING SIGNAL (advise-only - do NOT wire without Yarden's ok; updated each week)
 1. **The catalyst-classification gap.** John's biggest edge over our mechanical gate = judging a dip as
    *profit-taking (buyable)* vs *fundamental break (avoid)*. Our gate can't see this. Candidate: extend
@@ -407,6 +465,8 @@ Dec-11 "ETF distributions are not dividends". No stubs or admin this week.
 5. **(2026-08-27; TEMPERED 2026-12-01) John trades earnings via 2x ETFs, but only when LOW in range.** Oct-19 ELIL / Oct-20 METU he went hands-off when stretched into earnings - so our "earnings-soon=avoid" is mostly right; soften only for low-in-range names. He played NVDA earnings
    through NVDL (+$2,900 / 3 days). Tensions our `cpt_context` "earnings-soon = avoid" flag. Candidate: soften
    from AVOID to a size/structure caution. Verify against his earnings-trade video first; advise-only.
+   AGAINST 2026-12-17: "Golden Rules of selling premium is to avoid a companies earnings report"; Google
+   earnings "snapped me OFF". Only exception he names = deep OTM 1-day CSP (IV crush). Keep AVOID.
 6. **(2026-08-27) "Close" = manage the SHORT leg, never realize a campaign loss.** John's cheap-to-close +
    PAUSE on NAIL confirms it. Supports the roll-don't-close-red fix already shipped; net-new is modeling a
    PAUSE state (banked, long alive, no active short) distinct from ROLLED. Advise-only.
@@ -417,18 +477,21 @@ Dec-11 "ETF distributions are not dividends". No stubs or admin this week.
    Our flat 10%/trade produced the same concentrated losses (DPST/IREN/NAIL). Candidate: half size when
    regime = RISK-OFF. Needs Yarden's ok; validate on a replay copy first.
    +1 2026-12-02 "trading smaller and picking my spots"; +1 2026-12-04 "go small, 5 contracts".
+   +1 2026-12-14 "if I take any action its small"; +1 2026-12-16 "trade small , try not to have FOMO".
 9. **(2026-12-01) Hedged ITM CC (collar: + protective put, ~3-month).** New John structure after the
    washout. Wait for his published numbers + 2-3 live trades before modeling.
 10. **(2026-12-01) Universe: add a Dow/S&P vehicle (UDOW/UPRO).** They fell ~half as much as the Nasdaq
    in all 3 recent corrections; John is shifting there + LABU/DPST/FAS/ELIL + DRAM. Yarden's call.
    +1 2026-12-02/04 keeping UPRO, adding TNA, avoiding TQQQ; Dow/S&P "held up" again.
    +1 2026-12-07/08 TNA (Russell) is his main focus; "the Russell has held up well".
+   AGAINST (financials part only) 2026-12-14/16: FAS $140 under water, regional banks "worse month ever".
 11. **(2026-12-01) ITM strike = expected-move lower bound + support + >=1.2-1.5%/wk.** Not delta, not IV.
    Check strategy_pick against this (desk task).
    +1 2026-12-01 METU $21: strike chosen where assignment is acceptable and a good second-trade start.
    +1 2026-12-07 TNA $50: strike where price "fell below ... and rallied above it and has held" 4 days.
    Mixed 2026-12-09 ELIL: now quotes a flat "about -5% ITM" rule instead of the expected-move method;
    his 4-trade look-back is hindsight in a rising name - not evidence for either method.
+   +1 2026-12-15 TNA $40 CSP "near its recent bottom", good second trade if assigned; pays only 0.88%/wk.
 12. **(2026-12-01) 250-day MA as a support/context flag.** John cites it on S&P, TNA, DPST, META. Cheap to
    compute; advise-only.
    +1 2026-12-02 S&P re-took its 200-day MA - he uses 200 and 250; the idea is "a long MA", not one length.
@@ -441,3 +504,7 @@ Dec-11 "ETF distributions are not dividends". No stubs or admin this week.
 16. **(2026-12-12) Year-end ETF distributions can distort our paper marks.** Price drops by the payout and
    the OCC may adjust strikes. No distribution handling in code. Desk check in late Dec before trusting a
    sudden overnight P&L move on a held ETF. Advise-only.
+   +1 2026-12-16 AMZU "did not send out its late year distribution yet , so strike prices might be adjusted".
+17. **(2026-12-19) Prefer names that held up in the correction (relative strength).** John Dec-16/17 picks
+   AMZU and AAPU for their "resilience" while the market fell. Checkable (fall vs SPY/QQQ over N weeks).
+   Watch only: his examples are self-selected, and FAS was also a "held up" pick that went under water.
