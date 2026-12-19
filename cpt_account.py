@@ -104,7 +104,10 @@ def position_realized(p):
     weeklies, so use it directly; an open/rolled position's realized is its banked weeklies."""
     if p["status"] == "CLOSED":
         return p["closed"]["realized"]
-    return p["premium_banked"]
+    # [2026-12-19 honesty fix] an open campaign's realized ALSO includes the losses already realized when
+    # its 99-delta long call was rolled (long_roll_realized). They were left out, so ~$104k of real
+    # losses never reached the account (the rolled long's unrealized resets to the new contract).
+    return p["premium_banked"] + p.get("long_roll_realized", 0.0)
 
 
 def equity_curve(book, sizing):
@@ -117,8 +120,13 @@ def equity_curve(book, sizing):
         f = sizing.get(p["id"], {}).get("factor", 1.0)
         for w in p["weeklies"]:
             events.append((w["closed"], w["income_usd"] * f))
+        for r in p.get("long_rolls", []):          # long-call roll P&L lands on the day it was rolled
+            events.append((r["date"], r["old_pl"] * f))
+        carried = p.get("long_roll_realized", 0.0) - sum(r["old_pl"] for r in p.get("long_rolls", []))
+        if abs(carried) >= 1:                       # roll P&L with no dated record: book it at the open
+            events.append((p["opened"], carried * f))
         if p["status"] == "CLOSED":
-            incr = (p["closed"]["realized"] - p["premium_banked"]) * f
+            incr = (p["closed"]["realized"] - p["premium_banked"] - p.get("long_roll_realized", 0.0)) * f
             events.append((p["closed"]["date"], incr))
     events.sort(key=lambda e: e[0])
     curve, bal = [], STARTING_CASH

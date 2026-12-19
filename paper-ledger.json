@@ -94,11 +94,12 @@
           "strike": 35.0,
           "sold": 1.2,
           "buyback": 1.67,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.47,
+          "income_usd": -470.0,
+          "coc": -4.48,
           "days": 6,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-08",
@@ -127,11 +128,12 @@
           "strike": 29.0,
           "sold": 1.45,
           "buyback": 2.3,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.85,
+          "income_usd": -850.0,
+          "coc": -8.1,
           "days": 4,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-18",
@@ -149,11 +151,12 @@
           "strike": 30.0,
           "sold": 0.8,
           "buyback": 1.07,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.27,
+          "income_usd": -270.0,
+          "coc": -2.57,
           "days": 3,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-29",
@@ -204,33 +207,36 @@
           "strike": 26.0,
           "sold": 1.15,
           "buyback": 1.23,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.08,
+          "income_usd": -80.0,
+          "coc": -0.76,
           "days": 6,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-28",
           "strike": 26.0,
           "sold": 1.05,
           "buyback": 3.25,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -2.2,
+          "income_usd": -2200.0,
+          "coc": -20.95,
           "days": 9,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-11-03",
           "strike": 29.5,
           "sold": 0.5,
           "buyback": 5.4,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -4.9,
+          "income_usd": -4900.0,
+          "coc": -46.67,
           "days": 6,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-01",
@@ -299,7 +305,7 @@
           "reason": "-50% rule"
         }
       ],
-      "premium_banked": 15550.0,
+      "premium_banked": 6780.0,
       "events": [],
       "long_roll_realized": -14528.0,
       "long_rolls": [
@@ -381,22 +387,23 @@
           "strike": 102.0,
           "sold": 1.9,
           "buyback": 2.1,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.2,
+          "income_usd": -200.0,
+          "coc": -0.41,
           "days": 1,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         }
       ],
-      "premium_banked": 700.0,
+      "premium_banked": 500.0,
       "events": [],
       "closed": {
         "date": "2026-08-19",
         "cohort": "campaign",
-        "realized": -1525.0,
-        "coc": -3.11,
+        "realized": -1725.0,
+        "coc": -3.51,
         "days": 6,
-        "detail": "CASE B: GGLL 102.17 above 102C at 2d - closed both legs."
+        "detail": "CASE B: GGLL 102.17 above 102C at 2d - closed both legs. [2026-12-19 honesty fix: -200 of roll losses that had been floored to 0]"
       }
     },
     {
@@ -504,11 +511,12 @@
           "strike": 126.0,
           "sold": 4.1,
           "buyback": 13.55,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -9.45,
+          "income_usd": -9450.0,
+          "coc": -67.02,
           "days": 6,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-08",
@@ -537,11 +545,12 @@
           "strike": 130.0,
           "sold": 4.2,
           "buyback": 6.0,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.8,
+          "income_usd": -1800.0,
+          "coc": -12.77,
           "days": 4,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-18",
@@ -559,11 +568,12 @@
           "strike": 126.0,
           "sold": 1.85,
           "buyback": 2.38,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.53,
+          "income_usd": -530.0,
+          "coc": -3.76,
           "days": 3,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-29",
@@ -603,33 +613,36 @@
           "strike": 108.0,
           "sold": 4.2,
           "buyback": 4.55,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.35,
+          "income_usd": -350.0,
+          "coc": -2.48,
           "days": 6,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-28",
           "strike": 108.0,
           "sold": 3.1,
           "buyback": 12.23,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -9.13,
+          "income_usd": -9130.0,
+          "coc": -64.75,
           "days": 9,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-11-03",
           "strike": 120.5,
           "sold": 3.9,
           "buyback": 8.95,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -5.05,
+          "income_usd": -5050.0,
+          "coc": -35.82,
           "days": 6,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-01",
@@ -658,11 +671,12 @@
           "strike": 99.5,
           "sold": 0.8,
           "buyback": 1.43,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.63,
+          "income_usd": -630.0,
+          "coc": -4.47,
           "days": 4,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-08",
@@ -709,7 +723,7 @@
           "reason": "expired OTM"
         }
       ],
-      "premium_banked": 38200.0,
+      "premium_banked": 11260.0,
       "events": [],
       "long_roll_realized": -55130.0,
       "long_rolls": [
@@ -830,22 +844,24 @@
           "strike": 84.0,
           "sold": 1.42,
           "buyback": 1.69,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.27,
+          "income_usd": -270.0,
+          "coc": -0.59,
           "days": 1,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-08",
           "strike": 82.0,
           "sold": 0.86,
           "buyback": 2.56,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.7,
+          "income_usd": -1700.0,
+          "coc": -3.74,
           "days": 1,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-13",
@@ -863,11 +879,12 @@
           "strike": 78.0,
           "sold": 1.52,
           "buyback": 9.75,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -8.23,
+          "income_usd": -8230.0,
+          "coc": -18.09,
           "days": 3,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-26",
@@ -885,11 +902,12 @@
           "strike": 60.0,
           "sold": 2.4,
           "buyback": 7.22,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -4.82,
+          "income_usd": -4820.0,
+          "coc": -10.59,
           "days": 7,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-01",
@@ -918,33 +936,36 @@
           "strike": 52.0,
           "sold": 1.65,
           "buyback": 3.17,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.52,
+          "income_usd": -1520.0,
+          "coc": -3.34,
           "days": 2,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-07",
           "strike": 50.0,
           "sold": 2.45,
           "buyback": 4.25,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.8,
+          "income_usd": -1800.0,
+          "coc": -3.96,
           "days": 3,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-10",
           "strike": 46.5,
           "sold": 2.35,
           "buyback": 2.71,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.36,
+          "income_usd": -360.0,
+          "coc": -0.79,
           "days": 3,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-16",
@@ -958,7 +979,7 @@
           "reason": "CSP expired OTM"
         }
       ],
-      "premium_banked": 14180.0,
+      "premium_banked": -4520.0,
       "events": [
         {
           "date": "2026-08-18",
@@ -1028,22 +1049,24 @@
           "strike": 37.0,
           "sold": 1.7,
           "buyback": 3.0,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.3,
+          "income_usd": -1300.0,
+          "coc": -15.29,
           "days": 3,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-01",
           "strike": 34.0,
           "sold": 0.84,
           "buyback": 1.06,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.22,
+          "income_usd": -220.0,
+          "coc": -2.59,
           "days": 1,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-11",
@@ -1094,11 +1117,12 @@
           "strike": 36.0,
           "sold": 1.15,
           "buyback": 3.17,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -2.02,
+          "income_usd": -2020.0,
+          "coc": -23.76,
           "days": 6,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-26",
@@ -1116,44 +1140,48 @@
           "strike": 32.0,
           "sold": 0.83,
           "buyback": 0.99,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.16,
+          "income_usd": -160.0,
+          "coc": -1.88,
           "days": 3,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-11-03",
           "strike": 31.0,
           "sold": 1.05,
           "buyback": 1.98,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.93,
+          "income_usd": -930.0,
+          "coc": -10.94,
           "days": 5,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-01",
           "strike": 29.0,
           "sold": 1.3,
           "buyback": 14.12,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -12.82,
+          "income_usd": -12820.0,
+          "coc": -150.82,
           "days": 28,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-07",
           "strike": 14.5,
           "sold": 1.09,
           "buyback": 4.38,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -3.29,
+          "income_usd": -3290.0,
+          "coc": -38.71,
           "days": 6,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-10",
@@ -1182,14 +1210,15 @@
           "strike": 9.0,
           "sold": 0.36,
           "buyback": 0.7,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.34,
+          "income_usd": -340.0,
+          "coc": -4.0,
           "days": 1,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         }
       ],
-      "premium_banked": 4800.0,
+      "premium_banked": -16280.0,
       "events": [
         {
           "date": "2026-08-19",
@@ -1278,33 +1307,35 @@
           "strike": 37.0,
           "sold": 1.11,
           "buyback": 1.21,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.1,
+          "income_usd": -100.0,
+          "coc": -0.34,
           "days": 1,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-07",
           "strike": 37.0,
           "sold": 1.9,
           "buyback": 7.83,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -5.93,
+          "income_usd": -5930.0,
+          "coc": -20.45,
           "days": 6,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         }
       ],
-      "premium_banked": 5185.0,
+      "premium_banked": -845.0,
       "events": [],
       "closed": {
         "date": "2026-09-08",
         "cohort": "campaign",
-        "realized": 4200.0,
-        "coc": 14.48,
+        "realized": -1830.0,
+        "coc": -6.31,
         "days": 22,
-        "detail": "CASE B WIN: IREN 46.91 above 45C at 3d - campaign closed."
+        "detail": "CASE B WIN: IREN 46.91 above 45C at 3d - campaign closed. [2026-12-19 honesty fix: -6,030 of roll losses that had been floored to 0]"
       }
     },
     {
@@ -1341,33 +1372,36 @@
           "strike": 73.5,
           "sold": 0.44,
           "buyback": 0.57,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.13,
+          "income_usd": -130.0,
+          "coc": -0.29,
           "days": 11,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-08-31",
           "strike": 72.5,
           "sold": 1.81,
           "buyback": 4.53,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -2.72,
+          "income_usd": -2720.0,
+          "coc": -6.11,
           "days": 3,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-01",
           "strike": 68.0,
           "sold": 1.31,
           "buyback": 2.41,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.1,
+          "income_usd": -1100.0,
+          "coc": -2.47,
           "days": 1,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-09",
@@ -1396,22 +1430,24 @@
           "strike": 64.0,
           "sold": 1.35,
           "buyback": 2.39,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.04,
+          "income_usd": -1040.0,
+          "coc": -2.34,
           "days": 4,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-29",
           "strike": 61.0,
           "sold": 1.15,
           "buyback": 3.06,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.91,
+          "income_usd": -1910.0,
+          "coc": -4.29,
           "days": 11,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-07",
@@ -1440,11 +1476,12 @@
           "strike": 56.5,
           "sold": 1.66,
           "buyback": 3.62,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.96,
+          "income_usd": -1960.0,
+          "coc": -4.4,
           "days": 6,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-26",
@@ -1484,36 +1521,39 @@
           "strike": 51.0,
           "sold": 1.59,
           "buyback": 1.78,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.19,
+          "income_usd": -190.0,
+          "coc": -0.43,
           "days": 1,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-14",
           "strike": 50.0,
           "sold": 1.19,
           "buyback": 4.17,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -2.98,
+          "income_usd": -2980.0,
+          "coc": -6.7,
           "days": 6,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-15",
           "strike": 45.5,
           "sold": 1.18,
           "buyback": 1.6,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.42,
+          "income_usd": -420.0,
+          "coc": -0.94,
           "days": 1,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         }
       ],
-      "premium_banked": 6230.0,
+      "premium_banked": -6220.0,
       "events": [
         {
           "date": "2026-08-20",
@@ -1619,11 +1659,12 @@
           "strike": 35.0,
           "sold": 1.85,
           "buyback": 2.32,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.47,
+          "income_usd": -470.0,
+          "coc": -1.31,
           "days": 13,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-16",
@@ -1648,7 +1689,7 @@
           "reason": "CSP expired OTM"
         }
       ],
-      "premium_banked": 5735.0,
+      "premium_banked": 5265.0,
       "events": [],
       "closed": null
     },
@@ -1697,11 +1738,12 @@
           "strike": 330.0,
           "sold": 17.34,
           "buyback": 42.8,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -25.46,
+          "income_usd": -25460.0,
+          "coc": -10.61,
           "days": 3,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-04",
@@ -1719,22 +1761,24 @@
           "strike": 302.5,
           "sold": 11.4,
           "buyback": 14.45,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -3.05,
+          "income_usd": -3050.0,
+          "coc": -1.27,
           "days": 4,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-14",
           "strike": 290.0,
           "sold": 13.8,
           "buyback": 23.3,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -9.5,
+          "income_usd": -9500.0,
+          "coc": -3.96,
           "days": 6,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-09-18",
@@ -1763,22 +1807,24 @@
           "strike": 260.0,
           "sold": 15.9,
           "buyback": 28.9,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -13.0,
+          "income_usd": -13000.0,
+          "coc": -5.42,
           "days": 7,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-13",
           "strike": 230.0,
           "sold": 13.2,
           "buyback": 19.7,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -6.5,
+          "income_usd": -6500.0,
+          "coc": -2.71,
           "days": 7,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-26",
@@ -1807,11 +1853,12 @@
           "strike": 240.0,
           "sold": 11.6,
           "buyback": 17.65,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -6.05,
+          "income_usd": -6050.0,
+          "coc": -2.52,
           "days": 7,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-01",
@@ -1829,22 +1876,24 @@
           "strike": 250.0,
           "sold": 13.0,
           "buyback": 16.3,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -3.3,
+          "income_usd": -3300.0,
+          "coc": -1.38,
           "days": 7,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-14",
           "strike": 240.0,
           "sold": 15.3,
           "buyback": 17.45,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -2.15,
+          "income_usd": -2150.0,
+          "coc": -0.9,
           "days": 6,
-          "reason": "CSP roll down-and-out (avoid assignment)"
+          "reason": "CSP roll down-and-out (avoid assignment)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-18",
@@ -1858,7 +1907,7 @@
           "reason": "CSP expired OTM"
         }
       ],
-      "premium_banked": 65740.0,
+      "premium_banked": -3270.0,
       "events": [],
       "closed": null
     },
@@ -2162,11 +2211,12 @@
           "strike": 44.0,
           "sold": 0.95,
           "buyback": 2.78,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.83,
+          "income_usd": -1830.0,
+          "coc": -15.38,
           "days": 12,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-16",
@@ -2191,15 +2241,15 @@
           "reason": "-50% rule"
         }
       ],
-      "premium_banked": 3400.0,
+      "premium_banked": 1570.0,
       "events": [],
       "closed": {
         "date": "2026-12-01",
         "cohort": "campaign",
-        "realized": 1710.0,
-        "coc": 14.37,
+        "realized": -120.0,
+        "coc": -1.01,
         "days": 69,
-        "detail": "CALLED AWAY at expiry (win): AAPU 48.01 above 43C at -11d - campaign closed."
+        "detail": "CALLED AWAY at expiry (win): AAPU 48.01 above 43C at -11d - campaign closed. [2026-12-19 honesty fix: -1,830 of roll losses that had been floored to 0]"
       },
       "long_roll_realized": 2260.0,
       "long_rolls": [
@@ -2323,11 +2373,12 @@
           "strike": 27.5,
           "sold": 1.21,
           "buyback": 1.47,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.26,
+          "income_usd": -260.0,
+          "coc": -2.24,
           "days": 3,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-26",
@@ -2345,11 +2396,12 @@
           "strike": 26.0,
           "sold": 1.36,
           "buyback": 1.75,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.39,
+          "income_usd": -390.0,
+          "coc": -3.36,
           "days": 1,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-30",
@@ -2367,11 +2419,12 @@
           "strike": 23.5,
           "sold": 2.1,
           "buyback": 2.65,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.55,
+          "income_usd": -550.0,
+          "coc": -4.74,
           "days": 4,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-11-06",
@@ -2455,14 +2508,15 @@
           "strike": 12.0,
           "sold": 0.59,
           "buyback": 0.62,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.03,
+          "income_usd": -30.0,
+          "coc": -0.26,
           "days": 1,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         }
       ],
-      "premium_banked": 16105.0,
+      "premium_banked": 14875.0,
       "events": [],
       "closed": null,
       "long_roll_realized": -28810.0,
@@ -2556,11 +2610,12 @@
           "strike": 31.0,
           "sold": 0.7,
           "buyback": 3.0,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -2.3,
+          "income_usd": -2300.0,
+          "coc": -42.59,
           "days": 5,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-16",
@@ -2578,11 +2633,12 @@
           "strike": 30.0,
           "sold": 1.3,
           "buyback": 1.4,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.1,
+          "income_usd": -100.0,
+          "coc": -1.85,
           "days": 3,
-          "reason": "expired OTM"
+          "reason": "expired OTM",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-10-26",
@@ -2622,11 +2678,12 @@
           "strike": 22.0,
           "sold": 1.1,
           "buyback": 1.38,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.28,
+          "income_usd": -280.0,
+          "coc": -5.19,
           "days": 28,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-04",
@@ -2644,22 +2701,24 @@
           "strike": 22.0,
           "sold": 0.9,
           "buyback": 1.92,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -1.02,
+          "income_usd": -1020.0,
+          "coc": -18.89,
           "days": 3,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-08",
           "strike": 23.5,
           "sold": 0.9,
           "buyback": 1.45,
-          "income_ps": 0.0,
-          "income_usd": 0.0,
-          "coc": 0.0,
+          "income_ps": -0.55,
+          "income_usd": -550.0,
+          "coc": -10.19,
           "days": 1,
-          "reason": "CASE B roll (avoid closing red)"
+          "reason": "CASE B roll (avoid closing red)",
+          "honesty_fix": "2026-12-19: was floored to 0"
         },
         {
           "closed": "2026-12-14",
@@ -2684,7 +2743,7 @@
           "reason": "expired OTM"
         }
       ],
-      "premium_banked": 5750.0,
+      "premium_banked": 1500.0,
       "events": [],
       "closed": null,
       "long_roll_realized": -5450.0,
@@ -2777,6 +2836,7 @@
   ],
   "meta": {
     "last_marked": "2026-12-18",
-    "last_digest_week": "2026-W51"
+    "last_digest_week": "2026-W51",
+    "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
 }

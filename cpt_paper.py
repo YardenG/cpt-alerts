@@ -317,8 +317,11 @@ def _capital_base(pos):
 
 
 def _realize_weekly(pos, sold, buyback, reason):
-    """Record one weekly covered-call close (income = sold - buyback) and bank it."""
-    income_ps = max(0.0, (sold or 0) - (buyback or 0))
+    """Record one weekly short-leg close (income = sold - buyback) and bank it.
+    [2026-12-19 honesty fix] income can be NEGATIVE: a roll bought back for more than it was sold for is a
+    real realized loss. It used to be floored to 0 (max(0, ...)), which silently deleted ~$171k of roll
+    losses (10-lot units) and made the paper book look like it was winning through the Nov-Dec drop."""
+    income_ps = (sold or 0) - (buyback or 0)
     cap = _capital_base(pos) or (pos["income"]["strike"] if pos.get("income") else None)
     usd = round(income_ps * MULT * pos["contracts"], 0)
     days = _days_between(pos["income"]["cycle_opened"], _today())
