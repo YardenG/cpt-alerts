@@ -6,6 +6,35 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-18 | MEMBERS VIDEO | TRADING WITH A NET - BUYING A PROTECTIVE PUT
+_john@ucptdashboard.com - captured 2026-12-19_
+
+MEMBERS VIDEO
+- TRADING WITH A NET - BUYING A PROTECTIVE PUT
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/ePUCQjVprBA>
+
+---
+
+## 2026-12-18 | MEMBERS VIDEO | 🔥 LIVE 99 DELTA LONG ROLL SETUP - GGLL 🔥
+_john@cptdashboard.com - captured 2026-12-19_
+
+MEMBERS VIDEO
+- LIVE 99 DELTA LONG ROLL SETUP - GGLL
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/JgEDpbg9hZg>
+
+---
+
+
 ## 2026-12-17 | 🚨 EARNINGS CALENDAR FOR THE MAG-7 > THE IV CRUSH TRADE 🤔
 _john@corepositiontrading.com - captured 2026-12-18_
 
