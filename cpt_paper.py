@@ -63,6 +63,19 @@ LONG_ROLL_DTE = 10     # [OPS, Fix #2] roll the 99-delta long when <= this DTE. 
 # Premium; CSP vs 99-Delta is just how we STRUCTURE it") the premium is the same trade either way, so
 # his 4.46% premium yield is the correct like-for-like bar - and we now measure OURS the same way
 # (income / strike) instead of income / long-call-debit, which was the mismatch.
+def premium_yield_split(weeklies):
+    """[2026-12-19 basis fix] John's 4.46% is the average of his 42 winning weekly CLOSES only; his 20
+    rolls are NOT in it (phase2-findings-v1: rolls listed separately, net +$5,720). So the like-for-like
+    number for us is CLOSES ONLY. Rolls are reported on their own. Returns
+    dict(closes=(yield%, n), rolls=(yield%, n), all=(yield%, n)); yield = income / strike."""
+    def avg(L):
+        ys = [w["income_ps"] / w["strike"] * 100 for w in L if w.get("strike")]
+        return (sum(ys) / len(ys) if ys else 0.0, len(ys))
+    rolls = [w for w in weeklies if "roll" in (w.get("reason") or "").lower()]
+    closes = [w for w in weeklies if "roll" not in (w.get("reason") or "").lower()]
+    return dict(closes=avg(closes), rolls=avg(rolls), all=avg(weeklies))
+
+
 JOHN = dict(
     weekly=dict(avg=2944, coc=4.46, days=8.7, n=42),        # weekly closes - coc = premium yield (income/strike)
     campaign=dict(avg=10683, coc=9.71, days=26.8, n=12),    # PMCC / blended campaign closeouts
@@ -686,9 +699,11 @@ def report():
     print(f"  {'cohort':22} {'metric':12} {'ours':>10} {'John':>12}")
     _cohort_rows("weekly ITM-CC", weeklies, JOHN["weekly"], kind="weekly")
     # APPLES-TO-APPLES: premium yield = income / strike-notional, the SAME basis as John's 4.46%.
-    pys = [w["income_ps"] / w["strike"] * 100 for w in weeklies if w.get("strike")]
-    if pys:
-        print(f"  {'  (same basis)':22} {'prem yield%':12} {sum(pys)/len(pys):>10.2f} {JOHN['weekly']['coc']:>12.2f}")
+    ys = premium_yield_split(weeklies)
+    if ys["all"][1]:
+        print(f"  {'  closes only (=John)':22} {'prem yield%':12} {ys['closes'][0]:>10.2f} {JOHN['weekly']['coc']:>12.2f}")
+        print(f"  {'  rolls (not in John)':22} {'prem yield%':12} {ys['rolls'][0]:>10.2f} {'n/a':>12}")
+        print(f"  {'  all-in':22} {'prem yield%':12} {ys['all'][0]:>10.2f} {'n/a':>12}")
     _cohort_rows("campaign closeout", campaigns, JOHN["campaign"], kind="campaign")
     print()
 
@@ -745,12 +760,13 @@ def digest_text():
     if weeklies:
         avg = sum(w["income_usd"] for w in weeklies) / len(weeklies)
         # apples-to-apples with John: PREMIUM YIELD = income / strike-notional (same basis for CSP & CCW).
-        pys = [w["income_ps"] / w["strike"] * 100 for w in weeklies if w.get("strike")]
-        py = sum(pys) / len(pys) if pys else 0
+        ys = premium_yield_split(weeklies)
         cocs = [w["coc"] for w in weeklies if w["coc"] is not None]
         capeff = sum(cocs) / len(cocs) if cocs else 0
-        L.append(f"weekly premium yield: <b>ours {py:.2f}%</b> vs John 4.46% "
-                 f"<i>(same basis: income ÷ strike)</i>")
+        L.append(f"weekly premium yield, closes only: <b>ours {ys['closes'][0]:.2f}%</b> vs John 4.46% "
+                 f"<i>(same basis: income ÷ strike, rolls excluded like his)</i>")
+        L.append(f"  └ rolls (not in John's figure): ours {ys['rolls'][0]:+.2f}% (n={ys['rolls'][1]}) · "
+                 f"all-in {ys['all'][0]:.2f}%")
         L.append(f"  └ ${avg:,.0f}/wk avg · capital-efficient CoC {capeff:.2f}% (÷ long-call debit)")
     else:
         L.append("weekly: none closed yet vs John 4.46% premium yield")

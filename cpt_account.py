@@ -395,12 +395,13 @@ def vs_john(book):
     import cpt_paper as cp
     pos = book["positions"]
     weeklies = [w for p in pos for w in p["weeklies"]]
-    pys = [w["income_ps"] / w["strike"] * 100 for w in weeklies if w.get("strike")]
+    ys = cp.premium_yield_split(weeklies)     # closes-only is like-for-like with John's 4.46%
     wdays = [w["days"] for w in weeklies]
     camps = [p for p in pos if (p.get("closed") or {}).get("cohort") == "campaign"]
     J = cp.JOHN
     return dict(
-        wy=sum(pys) / len(pys) if pys else 0.0, jwy=J["weekly"]["coc"],
+        wy=ys["closes"][0], jwy=J["weekly"]["coc"], n_close=ys["closes"][1],
+        ry=ys["rolls"][0], n_roll=ys["rolls"][1], ay=ys["all"][0],
         wd=sum(wdays) / len(wdays) if wdays else 0.0, jwd=J["weekly"]["days"],
         ccoc=(sum(p["closed"]["coc"] for p in camps) / len(camps)) if camps else None,
         jccoc=J["campaign"]["coc"],
@@ -423,8 +424,13 @@ def _cmp_row(label, ours, john, fmt, caption, ours_cls=""):
 def _vs_john_section(v):
     pct = lambda x: f"{x:.2f}%"
     days = lambda x: f"{x:.1f}d"
-    rows = [_cmp_row("Weekly premium yield", v["wy"], v["jwy"], pct,
-                     f"income ÷ strike — same math for both · you n={v['n_week']}, John n={v['jn_week']}")]
+    rows = [_cmp_row("Weekly premium yield — closes only", v["wy"], v["jwy"], pct,
+                     f"income ÷ strike · rolls left out for both, as in John's figure · you n={v['n_close']}, John n={v['jn_week']}",
+                     ours_cls=_cls(v["wy"]))]
+    rows.append('<div class="vsrow"><div class="h"><span class="m">Rolls (not in John\'s figure)</span>'
+                f'<span class="cap">you: {v["n_roll"]} rolls averaging <b class="{_cls(v["ry"])}">{v["ry"]:+.2f}%</b> · '
+                f'all-in incl. rolls {v["ay"]:.2f}% · John publishes no roll yield '
+                '(his May–Jul slice: 20 rolls, net +$5,720)</span></div></div>')
     rows.append(_cmp_row("Weekly hold time", v["wd"], v["jwd"], days,
                          "days per weekly close — shorter = faster turnover"))
     if v["ccoc"] is not None:
