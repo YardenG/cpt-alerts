@@ -6,6 +6,32 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-19 | NEW 'TRADING WITH A NET' - ADDING A PROTECTIVE PUT CALCULATOR
+_john@corepositiontrading.com - captured 2026-12-20_
+
+✅ NEW 'TRADING WITH A NET' - ADDING A PROTECTIVE PUT CALCULATOR
+Just wanted everyone to know I've posted the new 'Protective Put'
+Calculator , it's the version you saw on screen using the ITM Covered Call
+trade using TNA (link below) ... I plan to ADD to this with another
+Protective Put idea calculator with educational videos. I want to add value
+to what you're doing by trying to use the stock market to generate income.
+These tools are very important and know that I use them for every trade I
+set up. Links below for the spreadsheet, CPT Phone App calculator and the
+video where I demonstrated the trade set up using this.
+
+👉 I am calling this 'Trading with a Net' and I will be doing many upcoming
+educational videos sharing my experiences.
+
+⭐ The New 'Adding a Protective Put' Calc link
+<https://docs.google.com/spreadsheets/d/1qSg9MUoqU6vmI_9hf0vY7XB5rwTs7HC3MF8cS1YPZ7Y/edit?usp=sharing>
+
+👉 NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+📽️ The video I demonstrated a trade setup <https://youtu.be/ePUCQjVprBA>
+
+---
+
+
 ## 2026-12-18 | MEMBERS VIDEO | TRADING WITH A NET - BUYING A PROTECTIVE PUT
 _john@ucptdashboard.com - captured 2026-12-19_
 
