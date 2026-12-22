@@ -6,6 +6,57 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-21 | ELI LILLY IN FOCUS FOR A MONTHLY 'SET IT AND FORGET IT' TRADE 🤔 💯
+_john@ucptdashboard.com - captured 2026-12-22_
+
+ELI LILLY IN FOCUS FOR A MONTHLY '*SET IT AND FORGET IT*' TRADE 🤔 💯
+Over the past year since watching Eli Lilly one thing jumps out at me
+
+👉 when it falls to near term support it usually bounces and with the focus
+of '*enter** trades** low*' so we have the most favorable chance to go
+higher , Lilly is at that level.
+
+I will be looking to ADD to my ELIL (2x ETF) and will do something with the
+Jan-15th expiration date ... keep an eye on Eli Lilly over the next month
+to see if this holds true again.
+
+👉 Take a look at the email I sent 1 week ago about back testing ELIL since
+July
+Click Here
+<https://ucptdashboardemails0725.blogspot.com/2026/12/ucptd-eli-lilly-using-elil-monthly-itm.html>
+
+---
+
+## 2026-12-21 | MEMBERS VIDEO | 2x ETF CASH DISTRIBUTION (NOT CASH) HOW TO ADJUST - ELIL EXAMPLE
+_john@cptdashboard.com - captured 2026-12-22_
+
+MEMBERS VIDEO
+- 2x ETF CASH DISTRIBUTION (NOT CASH) HOW TO ADJUST - ELIL EXAMPLE
+ SEE PICTURE BELOW
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/3n4teGqQgVw>
+
+---
+
+## 2026-12-21 | MEMBERS VIDEO | 🤔 TNA TRADE - WHAT WOULD YOU DO? OTM or ITM 🤔
+_john@cptdashboard.com - captured 2026-12-22_
+
+MEMBERS VIDEO
+- TNA TRADE - WHAT WOULD YOU DO? OTM or ITM
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/3n4teGqQgVw>
+
+---
+
+
 ## 2026-12-19 | NEW 'TRADING WITH A NET' - ADDING A PROTECTIVE PUT CALCULATOR
 _john@corepositiontrading.com - captured 2026-12-20_
 
