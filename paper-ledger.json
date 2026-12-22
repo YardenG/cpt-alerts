@@ -2327,11 +2327,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 14.0,
+        "strike": 12.5,
         "exp": "Dec-31",
         "exp_ts": 1798675200,
-        "sold": 0.86,
-        "cycle_opened": "2026-12-21"
+        "sold": 0.63,
+        "cycle_opened": "2026-12-22"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -2558,9 +2558,20 @@
           "coc": -9.35,
           "days": 6,
           "reason": "CASE B roll (avoid closing red)"
+        },
+        {
+          "closed": "2026-12-22",
+          "strike": 14.0,
+          "sold": 0.86,
+          "buyback": 0.23,
+          "income_ps": 0.63,
+          "income_usd": 630.0,
+          "coc": 5.43,
+          "days": 1,
+          "reason": "-50% rule"
         }
       ],
-      "premium_banked": 13790.0,
+      "premium_banked": 14420.0,
       "events": [],
       "closed": null,
       "long_roll_realized": -28810.0,
@@ -2890,7 +2901,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-21",
+    "last_marked": "2026-12-22",
     "last_digest_week": "2026-W51",
     "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
