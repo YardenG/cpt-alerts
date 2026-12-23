@@ -6,6 +6,21 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-22 | MEMBERS VIDEO | MAG-7 UPDATE w/ UPRO UDOW - DEC 22 2026
+_john@corepositiontrading.com - captured 2026-12-23_
+
+MEMBERS VIDEO
+- MAG-7 UPDATE w/ UPRO UDOW - DEC 22 2026
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/DFDMTaI5tk4>
+
+---
+
+
 ## 2026-12-21 | ELI LILLY IN FOCUS FOR A MONTHLY 'SET IT AND FORGET IT' TRADE 🤔 💯
 _john@ucptdashboard.com - captured 2026-12-22_
 
