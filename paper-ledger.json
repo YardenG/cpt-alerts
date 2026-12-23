@@ -797,11 +797,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 45.5,
-        "exp": "Dec-23",
-        "exp_ts": 1797984000,
-        "sold": 2.16,
-        "cycle_opened": "2026-12-16",
+        "strike": 53.0,
+        "exp": "Dec-30",
+        "exp_ts": 1798588800,
+        "sold": 1.1,
+        "cycle_opened": "2026-12-23",
         "cost_cc_bid": 1.47
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -999,9 +999,20 @@
           "coc": 4.57,
           "days": 6,
           "reason": "CSP expired OTM"
+        },
+        {
+          "closed": "2026-12-23",
+          "strike": 45.5,
+          "sold": 2.16,
+          "buyback": 0,
+          "income_ps": 2.16,
+          "income_usd": 2160.0,
+          "coc": 4.75,
+          "days": 7,
+          "reason": "CSP expired OTM"
         }
       ],
-      "premium_banked": -4520.0,
+      "premium_banked": -2360.0,
       "events": [
         {
           "date": "2026-08-18",
@@ -2901,7 +2912,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-22",
+    "last_marked": "2026-12-23",
     "last_digest_week": "2026-W51",
     "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
