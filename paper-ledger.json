@@ -1057,11 +1057,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 8.5,
-        "exp": "Dec-24",
-        "exp_ts": 1798070400,
-        "sold": 0.5,
-        "cycle_opened": "2026-12-15",
+        "strike": 11.5,
+        "exp": "Dec-31",
+        "exp_ts": 1798675200,
+        "sold": 0.37,
+        "cycle_opened": "2026-12-24",
         "cost_cc_bid": 0.95
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1249,9 +1249,20 @@
           "days": 1,
           "reason": "CSP roll down-and-out (avoid assignment)",
           "honesty_fix": "2026-12-19: was floored to 0"
+        },
+        {
+          "closed": "2026-12-24",
+          "strike": 8.5,
+          "sold": 0.5,
+          "buyback": 0,
+          "income_ps": 0.5,
+          "income_usd": 500.0,
+          "coc": 5.88,
+          "days": 9,
+          "reason": "CSP expired OTM"
         }
       ],
-      "premium_banked": -16280.0,
+      "premium_banked": -15780.0,
       "events": [
         {
           "date": "2026-08-19",
@@ -1391,11 +1402,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 44.5,
-        "exp": "Dec-24",
-        "exp_ts": 1798070400,
-        "sold": 1.36,
-        "cycle_opened": "2026-12-15",
+        "strike": 49.0,
+        "exp": "Dec-31",
+        "exp_ts": 1798675200,
+        "sold": 0.54,
+        "cycle_opened": "2026-12-24",
         "cost_cc_bid": 0.96
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1584,9 +1595,20 @@
           "days": 1,
           "reason": "CSP roll down-and-out (avoid assignment)",
           "honesty_fix": "2026-12-19: was floored to 0"
+        },
+        {
+          "closed": "2026-12-24",
+          "strike": 44.5,
+          "sold": 1.36,
+          "buyback": 0,
+          "income_ps": 1.36,
+          "income_usd": 1360.0,
+          "coc": 3.06,
+          "days": 9,
+          "reason": "CSP expired OTM"
         }
       ],
-      "premium_banked": -6220.0,
+      "premium_banked": -4860.0,
       "events": [
         {
           "date": "2026-08-20",
@@ -2912,7 +2934,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-23",
+    "last_marked": "2026-12-24",
     "last_digest_week": "2026-W51",
     "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
