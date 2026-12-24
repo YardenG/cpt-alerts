@@ -6,6 +6,37 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-23 | MEMBERS VIDEO | HOW I SETUP A MAG-7 TRADE - ELI LILLY (ELIL)
+_john@ucptdashboard.com - captured 2026-12-24_
+
+MEMBERS VIDEO
+- HOW I SETUP A MAG-7 TRADE - ELI LILLY (ELIL)
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/oHa6fAFkFPQ>
+
+---
+
+## 2026-12-23 | TNA $49 STRIKE IS IN LIMIT - OPEN
+_john@ucptdashboard.com - captured 2026-12-24_
+
+TNA $49 STRIKE IS IN LIMIT - OPEN
+I have to leave my desk for a bit , this trade is in limit order and is
+open ... my cost is $49.13 , yes, going to use the $49 strike in hopes to
+make some cash flow and will have to give up -0.13 cents at close Dec-31 is
+it takes and Im ok with it.
+
+Why am Im being impatient? I only have 'basially' 4 days ... 1/2 tomorrow,
+3 days then 1/2 Thursday so unless TNA pops this might be the best I get.
+
+I will post if it takes 🙏
+
+---
+
+
 ## 2026-12-22 | MEMBERS VIDEO | MAG-7 UPDATE w/ UPRO UDOW - DEC 22 2026
 _john@corepositiontrading.com - captured 2026-12-23_
 
