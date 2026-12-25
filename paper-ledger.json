@@ -2934,8 +2934,8 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-24",
-    "last_digest_week": "2026-W51",
+    "last_marked": "2026-12-25",
+    "last_digest_week": "2026-W52",
     "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
 }
