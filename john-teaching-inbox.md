@@ -6,6 +6,185 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-24 | FINAL TAX HARVESTING DAY FOR 2026 (IF THIS APPLIES TO YOU)
+_john@corepositiontrading.com - captured 2026-12-25_
+
+FINAL TAX HARVESTING DAY FOR 2026 (IF THIS APPLIES TO YOU)
+Tax-loss harvesting is a strategy where an investor intentionally sells
+positions at a loss to offset capital gains, reducing the amount of tax
+owed—and it can be especially powerful for active traders who regularly
+realize profits.
+
+*Here's how it works in simple terms:* if you have realized gains from
+stocks or options, those gains are taxable. 👉 By selling another position
+that's currently at a loss, you *"harvest"* that loss and use it to offset
+your gains dollar-for-dollar. For example, if you have $20,000 in realized
+gains and sell a losing position for a $15,000 loss, you're only taxed on
+$5,000 of net gains.
+
+For traders, this can be extremely beneficial because:
+
+Losses first offset gains of the same type (short-term vs. short-term,
+long-term vs. long-term), which is ideal since short-term gains are taxed
+at higher ordinary income rates.
+
+If total losses exceed gains, up to $3,000 per year can be used to offset
+ordinary income, with the remainder carried forward indefinitely.
+
+It allows you to clean up underperforming positions while improving
+after-tax returns.
+
+🚨 *One key rule to understand* is the wash sale rule, which prevents you
+from claiming a loss if you repurchase the same or a "substantially
+identical" security within 30 days before or after the sale. Traders often
+work around this by waiting 31 days, switching to a similar—but not
+identical—asset, or using ETFs to maintain market exposure.
+
+*Bottom line: *tax-loss harvesting doesn't eliminate losses, but it turns
+them into a tax asset. For investors and traders who generate consistent
+gains, it's one of the most effective ways to keep more of what you
+make—especially when used intentionally before year-end or during periods
+of market volatility.
+
+---
+
+## 2026-12-24 | 💯 2027 AI CHIP TRADE > NIBBLE UNTIL AFTER MAG-7 EARNINGS 🤔
+_john@ucptdashboard.com - captured 2026-12-25_
+
+💯 2027 AI CHIP TRADE > 👉 NIBBLE UNTIL AFTER MAG-7 EARNINGS 🤔
+I want to encourage everyone to remain cautious when trading AI-related
+semiconductor stocks. We are likely to experience periods of significant
+volatility, including strong rallies, but the real risk is not necessarily
+current semiconductor earnings — 👉 *it is future data center spending and
+financing issues.*
+
+Many of these companies continue to deliver exceptional earnings and
+tremendous growth. Nvidia, for example, could report earnings growth of 75%
+versus Wall Street's expectations of 60%, but even that may not be the
+story that ultimately drives the stock price.
+
+👉 *Micron is a perfect example.* Despite delivering exceptional earnings
+and exceeding expectations, Wall Street is looking beyond the here and now.
+Investors are already evaluating the sustainability of data center spending
+throughout 2027 and the potential impact on semiconductor earnings in 2028.
+
+Unfortunately, these companies could find themselves being punished today
+for a potential slowdown that may not materialize for another year or
+longer. Remember, the stock market is a forward-looking mechanism, and
+strong earnings today do not necessarily translate into higher stock prices
+tomorrow.
+
+✅ *My suggestion is that if you're going to participate in the AI chip
+trade, whether through SOXL or individual semiconductor companies, just
+nibble rather than establish large positions.*
+
+I would remain cautious until we get through the Magnificent Seven's
+first-quarter 2027 earnings announcements and gain greater clarity
+regarding their capital expenditure (CapEx) commitments, particularly those
+related to AI infrastructure and data centers.
+
+The real story is not how much money the chipmakers are making today, but
+how much money their customers are willing to spend tomorrow.
+
+If you wanted something with SOXL and you were going to do 500 shares ...
+do 300 or maybe 200 and then watch the trade for a week , then maybe enter
+the other for the next week.  Just how I plan to approach anything AI this
+coming year. 🙏
+
+ALWAYS ask questions and if you want 'what would John do?' send it 💯👈
+
+---
+
+## 2026-12-24 | 💯 YOU HAVE TO SEE THIS > ALWAYS TEASE THE MID WHEN BUYING / SELLING OPTIONS 👇
+_john@cptdashboard.com - captured 2026-12-25_
+
+💯 ALWAYS TEASE THE MID WHEN BUYING / SELLING OPTIONS 👇
+Check this out ... wanting to take a position in SOXL for an ITM CC I
+negotiated the MID price by entering a price LOWER than the MID and slowly
+working my price UP as not to pay that much in time value cost ... take a
+look at this ...
+
+100% got this option for Zero time value cost. Now, how John can this
+happen ... I call BS on this ... no, *the market maker makes a market* and
+at this moment the market maker took my LIMIT order ... maybe its a crazy
+day and the market maker is dealing trades tighter to the MID just to clear
+all trades ... Just know this , ALWAYS work your MID to not pay that much
+in TV cost.
+
+Crazy ... and this is not the first time for me that this has happened.
+
+Stay tuned for the ITM CC trade coming. 🙏👍
+
+---
+
+## 2026-12-24 | 🤔 2 Ideas for Managing Trading Profits — The Tax Bucket & Preserving Equity
+_john@corepositiontrading.com - captured 2026-12-25_
+
+*2 Ideas for Managing Trading Profits — The Tax Bucket & Preserving Equity*
+ (merely me thinking out loud and maybe someone will like this ❤️)
+
+As traders, we will make and lose money throughout the year. Sometimes, we
+lose sight of the fact that we have capital gains taxes that will
+eventually come due.
+
+*😡 Just as we've experienced over the past two years, when it's time to
+“Pay the Tax Man,” the markets can get wrecked, leaving us selling
+depressed stocks or ETFs at the absolute WORST time to raise cash for our
+tax obligations 😡*
+
+*#1 — The Tax Bucket Strategy 💯 *
+
+I believe it was in 2024 that I introduced my Tax Bucket idea.
+
+I've built this directly into my trading spreadsheet. For every realized
+trading profit, I allocate 25% off the top and move it into a dedicated tax
+account.
+
+I then invest that money in an income-producing fund, such as XDTE or, more
+recently, SPYI. I reinvest the distributions (DRIP), allowing that money to
+potentially generate additional income throughout the year while preparing
+for my tax obligations.
+
+*🤔 The objective is simple: *Set aside money for taxes throughout the year
+rather than being forced to sell investments at an unfavorable time.
+
+*#2 — Preserving My Trading Profits & Equity 🙏*
+
+I've also decided to implement another strategy going forward.
+
+When I place a new trade, I plan to take an amount equal to the Projected
+Premium Profit and invest it in something like SGOV or SPYI as a way of
+setting aside and preserving equity.
+
+Last year, I made a substantial amount of money trading. However, following
+the recent AI-related market sell-off, I found myself sitting back and
+asking:
+
+*“Where is it?” 👀 🤯 *
+
+As active traders, our profits often find their way into other trades. We
+continually redeploy our capital, and we rarely get that opportunity to sit
+back, look at our accumulated profits and say, “There it is!”
+
+Going forward, you will see me opening trades and purchasing an equivalent
+dollar amount of SPYI or SGOV as a placeholder for those projected profits.
+
+Of course, projected profits are not guaranteed, and funds like SPYI can
+also experience drawdowns. SGOV offers a more conservative alternative when
+capital preservation is the primary objective.
+
+The idea is to build a separate pool of equity rather than continually
+recycling every dollar back into active trading.
+
+These are two ideas I am personally implementing to better manage my
+trading income, prepare for taxes and build long-term equity.
+
+🤔 *What are your thoughts* on the Tax Bucket Strategy and the idea of
+setting aside equity using SPYI or SGOV?
+
+---
+
+
 ## 2026-12-23 | MEMBERS VIDEO | HOW I SETUP A MAG-7 TRADE - ELI LILLY (ELIL)
 _john@ucptdashboard.com - captured 2026-12-24_
 
