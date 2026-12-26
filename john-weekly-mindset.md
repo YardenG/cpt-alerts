@@ -1,22 +1,21 @@
-CPT weekly mindset - week of 2026-12-19
+CPT weekly mindset - week of 2026-12-26
 
-Bottom line: John is playing defense. Small trades, longer holds, and stay away from earnings.
+Bottom line: John spent the week on going small and protecting profits. We agree with most of it, with one exception.
 
 What John taught:
-- Avoid selling options over a company's earnings report. Google earnings hurt him last time. Next Mag-7 reports: Jan-27 to Feb-24.
-- Pick names that held up while the market fell. He likes Apple and Amazon (AAPU, AMZU) for Jan-15 monthly trades.
-- In a bad market, take less pay for more safety: TNA $40 put for 31 days, about 0.88% a week (his figure).
-- If you switch from a losing position to another, carry the loss with you. Do not pretend it is a fresh start.
-- Trade small and do not chase (no FOMO).
+- AI chips (SOXL): "just nibble". Buy 200-300 instead of 500, wait a week, then maybe add. Stay careful until Mag-7 earnings in late Jan / Feb.
+- Price your orders below the mid and step up slowly so you pay less extra time value.
+- Set money aside: 25% of each realized profit into a tax account, and park profits in SGOV/SPYI so they are not all put back into trades.
+- Eli Lilly near support: he plans a Jan-15 monthly trade, ending before its Feb-03 earnings.
 
 What changed in our view:
-- Stronger: our "avoid earnings" rule stays as is. John's own loss backs it.
-- New idea to watch: favor names that fell less than the market. Not proven yet.
+- New idea to watch: show "profit banked" apart from "money at risk" in the paper book. Report only, no trading change.
+- More support for small size and for splitting one entry into steps.
 
 Where we disagree with John:
-- Switching losers into a new name "for hope" is not a reason to trade. A switch should pass the same test as a new trade.
-- His one-day earnings put trade (example on Micron) is a bet, not a system rule. We skip it.
+- TNA $49: he took a trade that loses a little if assigned, and said it was out of impatience. Our system should skip set-ups like that.
+- He sets aside profit he expects to make. We would only set aside profit already made.
 
-Paper book last priced: 2026-12-18
+Paper book last priced: 2026-12-25
 
 All advice-only. Nothing in the engine changed.

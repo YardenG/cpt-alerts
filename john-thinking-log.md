@@ -1,5 +1,5 @@
 # John's Thinking Log - situational-awareness & discretionary reasoning
-<!-- distilled-through: 2026-12-18 -->
+<!-- distilled-through: 2026-12-24 -->
 
 Our system has a mechanical gate (pos/RSI) + a deterministic context layer (`cpt_context.py`: regime,
 sector, earnings, seasonality). This log captures John's QUALITATIVE reasoning from his real emails -
@@ -440,6 +440,65 @@ The protective-put video title fits signal #9, but there is no text, so nothing 
 - **Our view:** the bounce and bottom calls are forecasts, which we do not trade. The habit - small size,
   few actions in a bear market - is +1 for signal #8. Duplicates 2026-12-01 K and 2026-12-05 B otherwise.
 
+## 2026-12-26 - weekly pass (7 emails read, 4 skipped)
+
+Read in full: Dec-19 protective put calculator, Dec-21 Eli Lilly "set it and forget it", Dec-23 TNA $49
+strike, Dec-24 tax-loss harvesting, Dec-24 AI chip trade "nibble", Dec-24 "tease the mid", Dec-24 tax
+bucket / preserving equity. Skipped: 4 members-video stubs (Dec-21 2x ETF distribution adjust, Dec-21 TNA
+OTM or ITM, Dec-22 Mag-7 update UPRO/UDOW, Dec-23 Mag-7 setup ELIL). No text, nothing drawn from them.
+
+### A. AI chips: go small, enter in steps, wait for Mag-7 CapEx news (Dec 24)
+- "the real risk is not necessarily current semiconductor earnings - it is future data center spending
+  and financing issues." "Micron is a perfect example" - beat expectations, still punished. "just nibble
+  rather than establish large positions"; cautious "until we get through the Magnificent Seven's
+  first-quarter 2027 earnings". Example: instead of 500 SOXL shares "do 300 or maybe 200 and then watch
+  the trade for a week, then maybe enter the other for the next week."
+- **Our view:** agree on the size part - +1 for signal #8. Entering in two steps a week apart is new: a
+  time ladder next to the strike ladder of signal #14 (+1, same idea "split it up"). The Mag-7 CapEx call
+  itself is a forecast and we do not trade forecasts. Micron (good report, falling price) is +1 for
+  signal #1: "why is it down" cannot be read from earnings alone. Nothing to change in the engine now.
+
+### B. Work the limit price up from below the mid (Dec 24)
+- On a SOXL ITM covered call entry he entered "a price LOWER than the MID and slowly working my price UP";
+  says he got the option for "Zero time value cost"; "ALWAYS work your MID to not pay that much in TV cost."
+- **Our view:** agree as a habit; confirms the limit-order discipline in signal #2. But a zero-time-value
+  fill is an outlier he chose to show, not a normal fill. Our paper book must not assume fills better
+  than the mid. Desk check only: confirm how paper fills are priced. No engine change.
+
+### C. TNA $49: taking a trade that loses a little if assigned, because time is short (Dec 23)
+- "my cost is $49.13 , yes, going to use the $49 strike ... will have to give up -0.13 cents at close
+  Dec-31". "Why am Im being impatient? I only have 'basially' 4 days".
+- **Our view:** disagree. He says himself it is impatience. A set-up where the assigned outcome is a small
+  loss by design is the kind of trade our gate should skip; it goes against his own strike rule (signal
+  #11: a strike where assignment is fine). Noted AGAINST on #11. Nothing to change; our engine has no
+  "use the last days of the year" pressure, and should not.
+
+### D. Eli Lilly at near-term support, Jan-15 monthly (Dec 21)
+- "when it falls to near term support it usually bounces"; "enter trades low"; will add ELIL for Jan-15.
+- **Our view:** duplicates 2026-12-12 B and 2026-12-19 B (Apple). "Usually bounces" is his own look-back,
+  not tested. Jan-15 expiry is before Lilly's Feb-03 earnings - +1 for keeping AVOID (signal #5).
+
+### E. Money handling: tax bucket, banking profits, tax-loss harvesting (Dec 24, two emails)
+- Tax bucket: "For every realized trading profit, I allocate 25% off the top and move it into a dedicated
+  tax account", held in XDTE / SPYI. New idea: for each new trade, put "an amount equal to the Projected
+  Premium Profit" into SGOV or SPYI. Reason: after the AI sell-off, "Where is it?" - profits kept getting
+  redeployed. He states he "made a substantial amount of money trading" last year (unverified). He also
+  notes "projected profits are not guaranteed, and funds like SPYI can also experience drawdowns."
+- Tax-loss harvesting email: general explainer, wash sale rule ("within 30 days before or after").
+- **Our view:** the core idea - separate banked profit from trading money, so a drawdown cannot eat it -
+  is sound and fits the sizing lesson (#8). We would set aside REALIZED profit, not projected profit:
+  projected premium can still be lost, so moving it out early is moving money you may not have made.
+  Taxes are Yarden's personal matter and out of scope for the paper book. Wash sale is a side note on
+  2026-12-19 C (rotating DPST to FAS): a close substitute may count as "substantially identical" - a
+  question for a tax adviser, not for our engine. New candidate signal #18 (reporting only).
+
+### F. Protective put calculator posted (Dec 19)
+- New "Trading with a Net" calculator; "I plan to ADD to this with another Protective Put idea calculator
+  with educational videos." "These tools are very important and know that I use them for every trade I
+  set up."
+- **Our view:** still no published trade numbers or results for the hedged structure. Signal #9 stays
+  "wait". Nothing to change.
+
 ### RUNNING LEARNING SIGNAL (advise-only - do NOT wire without Yarden's ok; updated each week)
 1. **The catalyst-classification gap.** John's biggest edge over our mechanical gate = judging a dip as
    *profit-taking (buyable)* vs *fundamental break (avoid)*. Our gate can't see this. Candidate: extend
@@ -449,9 +508,13 @@ The protective-put video title fits signal #9, but there is no text, so nothing 
    +1 2026-12-04 MSFT "AI ghost": he doubts the fear but still waits rather than buying - his read
    gates caution more than entries.
    +1 2026-12-07/08 waits out Fed day + Nvidia report before any TNA entry - again caution, not buying.
+   +1 2026-12-24 Micron beat expectations and still fell (market looks at 2027 data-center spending) - a
+   good report alone does not tell you why a name is down.
 2. **Confirmations (already in our engine, now validated by John's own words):** entry at/around the KC
    MID; broad-market regime as backdrop; the limit-order-at-the-number exit discipline.
    +1 2026-12-09 GGLL: still looks for bottoms "near the bottom of the Keltner Channel".
+   +1 2026-12-24 "ALWAYS work your MID": limit below mid, step up. His "Zero time value cost" SOXL fill is
+   an outlier; paper fills should never assume better than mid (desk check).
 3. **(2026-08-15) Long-call/short-call expiry offset.** John says he now buys the 99-delta long call
    ~2-3 weeks past the covered-call expiration as standard practice, not just when rolling underwater -
    a deliberate management buffer. Check whether `cpt_legs.py` matches this offset; if not, candidate
@@ -467,6 +530,7 @@ The protective-put video title fits signal #9, but there is no text, so nothing 
    from AVOID to a size/structure caution. Verify against his earnings-trade video first; advise-only.
    AGAINST 2026-12-17: "Golden Rules of selling premium is to avoid a companies earnings report"; Google
    earnings "snapped me OFF". Only exception he names = deep OTM 1-day CSP (IV crush). Keep AVOID.
+   +1 (for AVOID) 2026-12-21 ELIL Jan-15 expiry chosen before the Feb-03 earnings.
 6. **(2026-08-27) "Close" = manage the SHORT leg, never realize a campaign loss.** John's cheap-to-close +
    PAUSE on NAIL confirms it. Supports the roll-don't-close-red fix already shipped; net-new is modeling a
    PAUSE state (banked, long alive, no active short) distinct from ROLLED. Advise-only.
@@ -478,8 +542,10 @@ The protective-put video title fits signal #9, but there is no text, so nothing 
    regime = RISK-OFF. Needs Yarden's ok; validate on a replay copy first.
    +1 2026-12-02 "trading smaller and picking my spots"; +1 2026-12-04 "go small, 5 contracts".
    +1 2026-12-14 "if I take any action its small"; +1 2026-12-16 "trade small , try not to have FOMO".
+   +1 2026-12-24 AI chips: "just nibble rather than establish large positions" (200-300 instead of 500).
 9. **(2026-12-01) Hedged ITM CC (collar: + protective put, ~3-month).** New John structure after the
    washout. Wait for his published numbers + 2-3 live trades before modeling.
+   2026-12-19 calculator posted, still no trade numbers or results. Still wait.
 10. **(2026-12-01) Universe: add a Dow/S&P vehicle (UDOW/UPRO).** They fell ~half as much as the Nasdaq
    in all 3 recent corrections; John is shifting there + LABU/DPST/FAS/ELIL + DRAM. Yarden's call.
    +1 2026-12-02/04 keeping UPRO, adding TNA, avoiding TQQQ; Dow/S&P "held up" again.
@@ -492,12 +558,16 @@ The protective-put video title fits signal #9, but there is no text, so nothing 
    Mixed 2026-12-09 ELIL: now quotes a flat "about -5% ITM" rule instead of the expected-move method;
    his 4-trade look-back is hindsight in a rising name - not evidence for either method.
    +1 2026-12-15 TNA $40 CSP "near its recent bottom", good second trade if assigned; pays only 0.88%/wk.
+   AGAINST 2026-12-23 TNA $49 strike vs $49.13 cost: a small loss if assigned, taken out of "impatience"
+   with 4 days left. His own rule broken, not a new rule.
 12. **(2026-12-01) 250-day MA as a support/context flag.** John cites it on S&P, TNA, DPST, META. Cheap to
    compute; advise-only.
    +1 2026-12-02 S&P re-took its 200-day MA - he uses 200 and 250; the idea is "a long MA", not one length.
 13. **(2026-12-01) Do NOT adopt the "Blended Trade" (averaging down).** Conflicts with his own sizing lesson.
 14. **(2026-12-05) Small size split across several strikes (strike ladder).** John Dec-04: "go small, 5
    contracts with different strikes". One data point; watch for repeats before considering it.
+   +1 2026-12-24 a TIME ladder: SOXL "do 300 or maybe 200 ... watch the trade for a week, then maybe enter
+   the other". Same idea (split the entry); two data points now.
 15. **(2026-12-12) Hold new entries the day before a big macro event.** John Dec-07/08 paused TNA until the
    Fed decision and the Nvidia report had passed. cpt_context has earnings dates but no Fed/CPI calendar.
    Two emails, same week; watch for repeats. Advise-only.
@@ -508,3 +578,7 @@ The protective-put video title fits signal #9, but there is no text, so nothing 
 17. **(2026-12-19) Prefer names that held up in the correction (relative strength).** John Dec-16/17 picks
    AMZU and AAPU for their "resilience" while the market fell. Checkable (fall vs SPY/QQQ over N weeks).
    Watch only: his examples are self-selected, and FAS was also a "held up" pick that went under water.
+18. **(2026-12-26) Show banked profit separately from trading money.** John Dec-24: 25% of realized profit to
+   a tax account; set aside profit in SGOV/SPYI so it is not all redeployed ("Where is it?"). Candidate for
+   the paper book: a reporting-only line "realized profit banked" vs "capital at risk" - no change to
+   sizing or trades. We would use REALIZED profit, not his "Projected Premium Profit". Advise-only.
