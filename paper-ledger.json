@@ -26,11 +26,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 22.5,
+        "strike": 23.5,
         "exp": "Dec-31",
         "exp_ts": 1798675200,
-        "sold": 0.95,
-        "cycle_opened": "2026-12-21"
+        "sold": 0.45,
+        "cycle_opened": "2026-12-28"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -314,9 +314,20 @@
           "coc": 1.19,
           "days": 4,
           "reason": "expired OTM"
+        },
+        {
+          "closed": "2026-12-28",
+          "strike": 22.5,
+          "sold": 0.95,
+          "buyback": 1.15,
+          "income_ps": -0.2,
+          "income_usd": -200.0,
+          "coc": -1.9,
+          "days": 7,
+          "reason": "CASE B roll (avoid closing red)"
         }
       ],
-      "premium_banked": 6905.0,
+      "premium_banked": 6705.0,
       "events": [],
       "long_roll_realized": -14528.0,
       "long_rolls": [
@@ -446,8 +457,8 @@
         "strike": 74.0,
         "exp": "Dec-31",
         "exp_ts": 1798675200,
-        "sold": 1.0,
-        "cycle_opened": "2026-12-21"
+        "sold": 1.15,
+        "cycle_opened": "2026-12-28"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -743,9 +754,20 @@
           "coc": 2.66,
           "days": 6,
           "reason": "expired OTM"
+        },
+        {
+          "closed": "2026-12-28",
+          "strike": 74.0,
+          "sold": 1.0,
+          "buyback": 1.5,
+          "income_ps": -0.5,
+          "income_usd": -500.0,
+          "coc": -3.55,
+          "days": 7,
+          "reason": "expired OTM"
         }
       ],
-      "premium_banked": 11635.0,
+      "premium_banked": 11135.0,
       "events": [],
       "long_roll_realized": -55130.0,
       "long_rolls": [
@@ -1402,11 +1424,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 49.0,
+        "strike": 48.5,
         "exp": "Dec-31",
         "exp_ts": 1798675200,
-        "sold": 0.54,
-        "cycle_opened": "2026-12-24",
+        "sold": 0.68,
+        "cycle_opened": "2026-12-28",
         "cost_cc_bid": 0.96
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1606,9 +1628,20 @@
           "coc": 3.06,
           "days": 9,
           "reason": "CSP expired OTM"
+        },
+        {
+          "closed": "2026-12-28",
+          "strike": 49.0,
+          "sold": 0.54,
+          "buyback": 0.98,
+          "income_ps": -0.44,
+          "income_usd": -440.0,
+          "coc": -0.9,
+          "days": 4,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": -4860.0,
+      "premium_banked": -5300.0,
       "events": [
         {
           "date": "2026-08-20",
@@ -1768,11 +1801,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 237.5,
+        "strike": 220.0,
         "exp": "Dec-31",
         "exp_ts": 1798675200,
-        "sold": 8.6,
-        "cycle_opened": "2026-12-21",
+        "sold": 4.0,
+        "cycle_opened": "2026-12-28",
         "cost_cc_bid": 22.1
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1971,9 +2004,20 @@
           "coc": 0.06,
           "days": 3,
           "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-28",
+          "strike": 237.5,
+          "sold": 8.6,
+          "buyback": 14.8,
+          "income_ps": -6.2,
+          "income_usd": -6200.0,
+          "coc": -2.61,
+          "days": 7,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": -3120.0,
+      "premium_banked": -9320.0,
       "events": [],
       "closed": null
     },
@@ -2360,11 +2404,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 12.5,
+        "strike": 14.0,
         "exp": "Dec-31",
         "exp_ts": 1798675200,
-        "sold": 0.63,
-        "cycle_opened": "2026-12-22"
+        "sold": 0.35,
+        "cycle_opened": "2026-12-28"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -2602,9 +2646,20 @@
           "coc": 5.43,
           "days": 1,
           "reason": "-50% rule"
+        },
+        {
+          "closed": "2026-12-28",
+          "strike": 12.5,
+          "sold": 0.63,
+          "buyback": 1.19,
+          "income_ps": -0.56,
+          "income_usd": -565.0,
+          "coc": -4.87,
+          "days": 6,
+          "reason": "CASE B roll (avoid closing red)"
         }
       ],
-      "premium_banked": 14420.0,
+      "premium_banked": 13855.0,
       "events": [],
       "closed": null,
       "long_roll_realized": -28810.0,
@@ -2663,11 +2718,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 29.0,
+        "strike": 29.5,
         "exp": "Dec-31",
         "exp_ts": 1798675200,
-        "sold": 0.8,
-        "cycle_opened": "2026-12-21"
+        "sold": 0.3,
+        "cycle_opened": "2026-12-28"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -2840,9 +2895,20 @@
           "coc": -59.26,
           "days": 6,
           "reason": "CASE B roll (avoid closing red)"
+        },
+        {
+          "closed": "2026-12-28",
+          "strike": 29.0,
+          "sold": 0.8,
+          "buyback": 0.7,
+          "income_ps": 0.1,
+          "income_usd": 100.0,
+          "coc": 1.85,
+          "days": 7,
+          "reason": "CASE B roll (avoid closing red)"
         }
       ],
-      "premium_banked": -1700.0,
+      "premium_banked": -1600.0,
       "events": [],
       "closed": null,
       "long_roll_realized": -5450.0,
@@ -2934,7 +3000,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-25",
+    "last_marked": "2026-12-28",
     "last_digest_week": "2026-W52",
     "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
