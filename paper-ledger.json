@@ -26,11 +26,11 @@
       },
       "income": {
         "right": "C",
-        "strike": 23.5,
-        "exp": "Dec-31",
-        "exp_ts": 1798675200,
-        "sold": 0.45,
-        "cycle_opened": "2026-12-28"
+        "strike": 23.0,
+        "exp": "Jan-08",
+        "exp_ts": 1799366400,
+        "sold": 0.85,
+        "cycle_opened": "2026-12-29"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -325,9 +325,20 @@
           "coc": -1.9,
           "days": 7,
           "reason": "CASE B roll (avoid closing red)"
+        },
+        {
+          "closed": "2026-12-29",
+          "strike": 23.5,
+          "sold": 0.45,
+          "buyback": 0.28,
+          "income_ps": 0.17,
+          "income_usd": 175.0,
+          "coc": 1.67,
+          "days": 1,
+          "reason": "expired OTM"
         }
       ],
-      "premium_banked": 6705.0,
+      "premium_banked": 6880.0,
       "events": [],
       "long_roll_realized": -14528.0,
       "long_rolls": [
@@ -446,19 +457,19 @@
       "context": "RISK-ON tape + KRE uptrend = supportive backdrop",
       "contracts": 10,
       "long_call": {
-        "strike": 97.0,
-        "exp": "Jan-08",
-        "exp_ts": 1799366400,
-        "ask_paid": 14.1,
-        "delta": 0.6666054405652564
+        "strike": 66.0,
+        "exp": "Feb-05",
+        "exp_ts": 1801785600,
+        "ask_paid": 12.0,
+        "delta": 0.68327513946705
       },
       "income": {
         "right": "C",
-        "strike": 74.0,
-        "exp": "Dec-31",
-        "exp_ts": 1798675200,
-        "sold": 1.15,
-        "cycle_opened": "2026-12-28"
+        "strike": 72.5,
+        "exp": "Jan-08",
+        "exp_ts": 1799366400,
+        "sold": 2.55,
+        "cycle_opened": "2026-12-29"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -765,11 +776,22 @@
           "coc": -3.55,
           "days": 7,
           "reason": "expired OTM"
+        },
+        {
+          "closed": "2026-12-29",
+          "strike": 74.0,
+          "sold": 1.15,
+          "buyback": 0.7,
+          "income_ps": 0.45,
+          "income_usd": 450.0,
+          "coc": 3.75,
+          "days": 1,
+          "reason": "expired OTM"
         }
       ],
-      "premium_banked": 11135.0,
+      "premium_banked": 11585.0,
       "events": [],
-      "long_roll_realized": -55130.0,
+      "long_roll_realized": -67730.0,
       "long_rolls": [
         {
           "date": "2026-10-29",
@@ -796,6 +818,19 @@
           "new_ask": 14.1,
           "new_time_value": 7.25,
           "new_delta": 0.667
+        },
+        {
+          "date": "2026-12-29",
+          "old_strike": 97.0,
+          "old_exp": "Jan-08",
+          "old_paid": 14.1,
+          "old_mark": 1.5,
+          "old_pl": -12600.0,
+          "new_strike": 66.0,
+          "new_exp": "Feb-05",
+          "new_ask": 12.0,
+          "new_time_value": 5.97,
+          "new_delta": 0.683
         }
       ]
     },
@@ -819,11 +854,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 53.0,
-        "exp": "Dec-30",
-        "exp_ts": 1798588800,
-        "sold": 1.1,
-        "cycle_opened": "2026-12-23",
+        "strike": 52.0,
+        "exp": "Jan-04",
+        "exp_ts": 1799020800,
+        "sold": 0.67,
+        "cycle_opened": "2026-12-29",
         "cost_cc_bid": 1.47
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1032,9 +1067,20 @@
           "coc": 4.75,
           "days": 7,
           "reason": "CSP expired OTM"
+        },
+        {
+          "closed": "2026-12-29",
+          "strike": 53.0,
+          "sold": 1.1,
+          "buyback": 0.6,
+          "income_ps": 0.5,
+          "income_usd": 495.0,
+          "coc": 0.93,
+          "days": 6,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": -2360.0,
+      "premium_banked": -1865.0,
       "events": [
         {
           "date": "2026-08-18",
@@ -1079,11 +1125,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 11.5,
-        "exp": "Dec-31",
-        "exp_ts": 1798675200,
-        "sold": 0.37,
-        "cycle_opened": "2026-12-24",
+        "strike": 11.0,
+        "exp": "Jan-08",
+        "exp_ts": 1799366400,
+        "sold": 0.49,
+        "cycle_opened": "2026-12-29",
         "cost_cc_bid": 0.95
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1282,9 +1328,20 @@
           "coc": 5.88,
           "days": 9,
           "reason": "CSP expired OTM"
+        },
+        {
+          "closed": "2026-12-29",
+          "strike": 11.5,
+          "sold": 0.37,
+          "buyback": 0.34,
+          "income_ps": 0.03,
+          "income_usd": 30.0,
+          "coc": 0.26,
+          "days": 5,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": -15780.0,
+      "premium_banked": -15750.0,
       "events": [
         {
           "date": "2026-08-19",
@@ -1424,11 +1481,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 48.5,
-        "exp": "Dec-31",
-        "exp_ts": 1798675200,
-        "sold": 0.68,
-        "cycle_opened": "2026-12-28",
+        "strike": 48.0,
+        "exp": "Jan-08",
+        "exp_ts": 1799366400,
+        "sold": 1.22,
+        "cycle_opened": "2026-12-29",
         "cost_cc_bid": 0.96
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1639,9 +1696,20 @@
           "coc": -0.9,
           "days": 4,
           "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-29",
+          "strike": 48.5,
+          "sold": 0.68,
+          "buyback": 0.91,
+          "income_ps": -0.23,
+          "income_usd": -230.0,
+          "coc": -0.47,
+          "days": 1,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": -5300.0,
+      "premium_banked": -5530.0,
       "events": [
         {
           "date": "2026-08-20",
@@ -2396,19 +2464,19 @@
       "context": "RISK-ON tape + IBIT uptrend = supportive backdrop",
       "contracts": 10,
       "long_call": {
-        "strike": 5.0,
-        "exp": "Jan-08",
-        "exp_ts": 1799366400,
-        "ask_paid": 11.6,
-        "delta": 0.9766870046987257
+        "strike": 9.0,
+        "exp": "Feb-05",
+        "exp_ts": 1801785600,
+        "ask_paid": 6.6,
+        "delta": 0.8497803245819042
       },
       "income": {
         "right": "C",
         "strike": 14.0,
-        "exp": "Dec-31",
-        "exp_ts": 1798675200,
-        "sold": 0.35,
-        "cycle_opened": "2026-12-28"
+        "exp": "Jan-08",
+        "exp_ts": 1799366400,
+        "sold": 0.93,
+        "cycle_opened": "2026-12-29"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -2657,12 +2725,23 @@
           "coc": -4.87,
           "days": 6,
           "reason": "CASE B roll (avoid closing red)"
+        },
+        {
+          "closed": "2026-12-29",
+          "strike": 14.0,
+          "sold": 0.35,
+          "buyback": 0.46,
+          "income_ps": -0.11,
+          "income_usd": -110.0,
+          "coc": -1.67,
+          "days": 1,
+          "reason": "expired OTM"
         }
       ],
-      "premium_banked": 13855.0,
+      "premium_banked": 13745.0,
       "events": [],
       "closed": null,
-      "long_roll_realized": -28810.0,
+      "long_roll_realized": -31310.0,
       "long_rolls": [
         {
           "date": "2026-10-29",
@@ -2689,6 +2768,19 @@
           "new_ask": 11.6,
           "new_time_value": 0.22,
           "new_delta": 0.977
+        },
+        {
+          "date": "2026-12-29",
+          "old_strike": 5.0,
+          "old_exp": "Jan-08",
+          "old_paid": 11.6,
+          "old_mark": 9.1,
+          "old_pl": -2500.0,
+          "new_strike": 9.0,
+          "new_exp": "Feb-05",
+          "new_ask": 6.6,
+          "new_time_value": 1.67,
+          "new_delta": 0.85
         }
       ]
     },
@@ -2710,19 +2802,19 @@
       "context": "META dropped -4.8% 1d ago and price sits low in the range = the John post-event dip ('the drop is the downside protection') - confirm the story is intact | RISK-ON tape + QQQ uptrend = supportive backdrop",
       "contracts": 10,
       "long_call": {
-        "strike": 19.0,
-        "exp": "Jan-08",
-        "exp_ts": 1799366400,
-        "ask_paid": 5.4,
-        "delta": 0.827625570667543
+        "strike": 29.5,
+        "exp": "Feb-05",
+        "exp_ts": 1801785600,
+        "ask_paid": 3.6,
+        "delta": 0.5042786584663359
       },
       "income": {
         "right": "C",
-        "strike": 29.5,
-        "exp": "Dec-31",
-        "exp_ts": 1798675200,
-        "sold": 0.3,
-        "cycle_opened": "2026-12-28"
+        "strike": 28.5,
+        "exp": "Jan-08",
+        "exp_ts": 1799366400,
+        "sold": 1.0,
+        "cycle_opened": "2026-12-29"
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
       "weeklies": [
@@ -2906,12 +2998,23 @@
           "coc": 1.85,
           "days": 7,
           "reason": "CASE B roll (avoid closing red)"
+        },
+        {
+          "closed": "2026-12-29",
+          "strike": 29.5,
+          "sold": 0.3,
+          "buyback": 0.12,
+          "income_ps": 0.17,
+          "income_usd": 175.0,
+          "coc": 4.86,
+          "days": 1,
+          "reason": "expired OTM"
         }
       ],
-      "premium_banked": -1600.0,
+      "premium_banked": -1425.0,
       "events": [],
       "closed": null,
-      "long_roll_realized": -5450.0,
+      "long_roll_realized": -1200.0,
       "long_rolls": [
         {
           "date": "2026-10-29",
@@ -2938,6 +3041,19 @@
           "new_ask": 5.4,
           "new_time_value": 1.03,
           "new_delta": 0.828
+        },
+        {
+          "date": "2026-12-29",
+          "old_strike": 19.0,
+          "old_exp": "Jan-08",
+          "old_paid": 5.4,
+          "old_mark": 9.65,
+          "old_pl": 4250.0,
+          "new_strike": 29.5,
+          "new_exp": "Feb-05",
+          "new_ask": 3.6,
+          "new_time_value": 3.6,
+          "new_delta": 0.504
         }
       ]
     },
@@ -3000,7 +3116,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-28",
+    "last_marked": "2026-12-29",
     "last_digest_week": "2026-W52",
     "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
