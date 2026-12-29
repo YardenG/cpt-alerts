@@ -6,6 +6,73 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-28 | APPLE'S CHART IS TELLING US SOMETHING 🤔
+_john@ucptdashboard.com - captured 2026-12-29_
+
+APPLE'S CHART IS TELLING US SOMETHING 🤔
+You can see support at the $325 level ... Wall Street rug pulls everything,
+Apple fell to its long term support and rallied. Now its trying to break
+resistance from pre-earnings and if it does (maybe not today) I could see
+Apple moving back into its 5 month trading range moving into earnings. 2027
+will bring new hardware and a new idea for using AI for all of it. I could
+Apple at all time highs again should the market truely move off this recent
+correction ... but in the mean time focus on its current range which looks
+to be top = $345 bottom = $335 IF you're asking me.
+
+I have (2) AAPU positions ... 1 being for Jan-15th and the other Im waiting.
+
+🤔 If you did something with AAPU with downside , that $37 strike has be a
+starting point , again , if I were to take a new position for Jan-15th
+
+---
+
+## 2026-12-28 | 👇 POOR MAN'S COVERED CALL 'LEAPS' DELTA > 99 vs 70 👇
+_john@ucptdashboard.com - captured 2026-12-29_
+
+POOR MAN'S COVERED CALL 'LEAPS' DELTA > 99 vs 70
+👉 I'm sending this email today because many have asked about doing the
+PMCC trade like me , they have seen YouTube videos where the person
+advocates buying the 70 delta ...
+
+I just completed a video outlining why buying the 70 Delta LEAPS call
+option is not the one you want to purchase ... below I will highlight ELIL
+Mar-2027 99 delta vs 70 delta and the time value cost difference and will
+show the Jun-2027 for effect ... With the PMCC trade we want 2 things > 1)
+The 99 effect > If the stock moves above your strike price you want your
+LEAPS to move 99% or 0.99 cents of a $1 move and 2) You want to pay LESS
+time value cost for basically 'borrowing' someones shares while you do the
+covered call. See my example's below for ELIL 'LEAPS' purchase and the
+difference is eye opening
+
+*Mar-2027 'LEAPS' or Long Call option*
+*✅ 99 delta - strike $16.35 , paid $16.40 , time value cost = $0.32 cents a
+share*
+*🛑 70 delta - strike $29.69 , paid $6.50 , time value cost = $2.53 a share*
+
+*Jun-2027 'LEAPS' or Long Call option*
+😡 70 delta - strike $16.69 , paid $8.50 , time value cost = $4.53 a share
+
+*I just completed a video I will be sending out ... 99 vs 70*
+
+keep an eye out for it.
+
+---
+
+## 2026-12-28 | MEMBERS VIDEO | PMCC - WHY BUYING THE 99 DELTA LEAPS IS CORRECT AND NOT THE 70 DELTA
+_john@corepositiontrading.com - captured 2026-12-29_
+
+MEMBERS VIDEO
+- PMCC - WHY BUYING THE 99 DELTA LEAPS IS CORRECT AND NOT THE 70 DELTA
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/MvhMJJ4u6ZU>
+
+---
+
+
 ## 2026-12-24 | FINAL TAX HARVESTING DAY FOR 2026 (IF THIS APPLIES TO YOU)
 _john@corepositiontrading.com - captured 2026-12-25_
 
