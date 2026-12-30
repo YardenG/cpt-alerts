@@ -6,6 +6,62 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-29 | TNA 99 DELTA TRADE > GOT ASSIGNED THIS MORNING > WHY? WHAT NOW?
+_john@ucptdashboard.com - captured 2026-12-30_
+
+TNA 99 DELTA TRADE > GOT ASSIGNED THIS MORNING > WHY? WHAT NOW?
+This morning I wake up and notice that something has happened with (5) TNA
+contracts , they are gone and my $45.50 ITM CC is closed ... well, because
+its so deep in the money , TNA is trading near $49 and with TNA sending an
+0.11 cent dividend , the call buyer of my $45.50 strike elects to exercise
+and take my shares.
+
+Exercise or being assigned means, they took my shares ... share I do not
+have so I am now short the stock at my strike of $45.50
+
+🤔 This is nothing to worry about ... I am 'Short' the shares but remember
+that I have (5) 99 Delta long call options to support the trade ... this
+means TNA can open Up or Down and they off set each other ... TNA goes Up,
+my short position goes down, my 99 delta ups up, TNA goes down, my short
+position goes up, my 99 delta goes down ... this is the importance of the
+99 delta effect as the short position will move 1 for 1 as I am short from
+my strike of $45.50 ... so the perfect off set is the 99 delta long call. I
+will let the market settle down so I can exit the short position (closing
+it) then selling my 99 delta (selling it) and the trade is over, basically
+max profit as there is not time value cost exiting the Dec-31st short call.
+
+See picture below and ask questions if you have them 👇
+
+---
+
+## 2026-12-29 | MEMBERS VIDEO | 🚨 99D TRADE - ASSIGNED EARLY , BEING SHORT , WHO PAYS DIVIDEND
+_john@cptdashboard.com - captured 2026-12-30_
+
+MEMBERS VIDEO
+- 🚨  99D TRADE - ASSIGNED EARLY , BEING SHORT , WHO PAYS DIVIDEND
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/NBmj1ZAbSlY>
+
+---
+
+## 2026-12-29 | REMINDER > DEC-31 > MARKET CLOSE EARLY (9:30AM PST) > CLOSE/ROLL CALLS > TAX HARVEST
+_john@corepositiontrading.com - captured 2026-12-30_
+
+DEC-31 > MARKET CLOSE EARLY (9:30AM PST) 🚨
+  > CLOSE/ROLL CALLS > TAX HARVEST 🤔 👈
+Just a friendly reminder that we close early on Thursday, so *ROLL/CLOSE*
+your Long Call trades *ABOUT* 1 hour prior to market close ...
+
+Also , if you have any tax harvesting for 2026 (1 for 1 profit/loss) it has
+to be done by Dec-31st 💯 🎯
+
+---
+
+
 ## 2026-12-28 | APPLE'S CHART IS TELLING US SOMETHING 🤔
 _john@ucptdashboard.com - captured 2026-12-29_
 
