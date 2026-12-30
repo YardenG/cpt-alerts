@@ -854,11 +854,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 52.0,
-        "exp": "Jan-04",
-        "exp_ts": 1799020800,
-        "sold": 0.67,
-        "cycle_opened": "2026-12-29",
+        "strike": 51.0,
+        "exp": "Jan-06",
+        "exp_ts": 1799193600,
+        "sold": 1.31,
+        "cycle_opened": "2026-12-30",
         "cost_cc_bid": 1.47
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -1078,9 +1078,20 @@
           "coc": 0.93,
           "days": 6,
           "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-30",
+          "strike": 52.0,
+          "sold": 0.67,
+          "buyback": 1.45,
+          "income_ps": -0.78,
+          "income_usd": -780.0,
+          "coc": -1.5,
+          "days": 1,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": -1865.0,
+      "premium_banked": -2645.0,
       "events": [
         {
           "date": "2026-08-18",
@@ -1869,11 +1880,11 @@
       "long_call": null,
       "income": {
         "right": "P",
-        "strike": 220.0,
-        "exp": "Dec-31",
-        "exp_ts": 1798675200,
-        "sold": 4.0,
-        "cycle_opened": "2026-12-28",
+        "strike": 210.0,
+        "exp": "Jan-08",
+        "exp_ts": 1799366400,
+        "sold": 9.0,
+        "cycle_opened": "2026-12-30",
         "cost_cc_bid": 22.1
       },
       "legs_note": "BS-EST from free Yahoo data (~15m delayed) - confirm live at execution",
@@ -2083,9 +2094,20 @@
           "coc": -2.61,
           "days": 7,
           "reason": "CSP roll down-and-out (avoid assignment)"
+        },
+        {
+          "closed": "2026-12-30",
+          "strike": 220.0,
+          "sold": 4.0,
+          "buyback": 9.8,
+          "income_ps": -5.8,
+          "income_usd": -5800.0,
+          "coc": -2.64,
+          "days": 2,
+          "reason": "CSP roll down-and-out (avoid assignment)"
         }
       ],
-      "premium_banked": -9320.0,
+      "premium_banked": -15120.0,
       "events": [],
       "closed": null
     },
@@ -3116,7 +3138,7 @@
     }
   ],
   "meta": {
-    "last_marked": "2026-12-29",
+    "last_marked": "2026-12-30",
     "last_digest_week": "2026-W52",
     "honesty_fix_2026_12_19": "59 losing rolls re-booked as losses (were floored to 0): -170,960 at 10-lot units. Account now also counts long-call roll losses (long_roll_realized)."
   }
