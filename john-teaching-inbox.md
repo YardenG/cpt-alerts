@@ -6,6 +6,21 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2026-12-30 | MEMBERS VIDEO | 🔴 CNBC NVDA TRADE I WOULD NEVER DO
+_john@ucptdashboard.com - captured 2026-12-31_
+
+MEMBERS VIDEO
+- 🔴 CNBC NVDA TRADE I WOULD NEVER DO
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/Mg52bA0ewvM>
+
+---
+
+
 ## 2026-12-29 | TNA 99 DELTA TRADE > GOT ASSIGNED THIS MORNING > WHY? WHAT NOW?
 _john@ucptdashboard.com - captured 2026-12-30_
 
