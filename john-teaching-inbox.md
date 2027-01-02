@@ -6,6 +6,21 @@ desk. Most recently captured first (within a run, newest email first).
 
 <!-- entries below, newest first -->
 
+## 2027-01-01 | MEMBERS VIDEO | WHY I'M BUYING SPYI - 💰 POSITION OF EQUITY💰
+_john@ucptdashboard.com - captured 2027-01-02_
+
+MEMBERS VIDEO
+- WHY I'M BUYING SPYI - 💰 POSITION OF EQUITY 💰
+> VIDEO HAS BEEN UPLOADED IN THE PHONE APP 👇
+⭐ NEW CPT Phone App Link (or Desktop) Click Link
+<https://app.cptdashboard.com/>
+Legacy Phone App Link (or Desktop) Click Link
+<https://bright-amusement-4588.glideapp.io/>
+YouTube Link 👈 <https://youtu.be/fk-yAk-LGZE>
+
+---
+
+
 ## 2026-12-31 | MEMBERS VIDEO | MAG-7 UPDATE DEC-31-2026 (AAPL AMZN LLY GOOG META MSFT NVDA)
 _john@corepositiontrading.com - captured 2027-01-01_
 
