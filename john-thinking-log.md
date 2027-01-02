@@ -1,5 +1,5 @@
 # John's Thinking Log - situational-awareness & discretionary reasoning
-<!-- distilled-through: 2026-12-24 -->
+<!-- distilled-through: 2027-01-01 -->
 
 Our system has a mechanical gate (pos/RSI) + a deterministic context layer (`cpt_context.py`: regime,
 sector, earnings, seasonality). This log captures John's QUALITATIVE reasoning from his real emails -
@@ -499,6 +499,50 @@ OTM or ITM, Dec-22 Mag-7 update UPRO/UDOW, Dec-23 Mag-7 setup ELIL). No text, no
 - **Our view:** still no published trade numbers or results for the hedged structure. Signal #9 stays
   "wait". Nothing to change.
 
+## 2027-01-02 - weekly pass (4 emails read, 5 skipped)
+
+Read in full: Dec-28 PMCC "LEAPS" delta 99 vs 70, Dec-28 Apple's chart, Dec-29 Dec-31 early close /
+close-roll / tax harvest reminder, Dec-29 TNA 99-delta trade assigned early. Skipped: 5 members-video
+stubs (Dec-28 PMCC 99 vs 70, Dec-29 "99D trade - assigned early, being short, who pays dividend", Dec-30
+CNBC NVDA trade, Dec-31 Mag-7 update, Jan-01 "why I'm buying SPYI"). No text, nothing drawn from them.
+
+### A. Early assignment before a payout: now short the shares, the 99-delta long is the hedge (Dec 29)
+- TNA "trading near $49", his $45.50 ITM covered call was exercised early because of "an 0.11 cent
+  dividend": "they took my shares ... share I do not have so I am now short the stock at my strike of
+  $45.50". "This is nothing to worry about": the (5) 99-delta long calls move nearly 1 for 1 against the
+  short shares. Plan: "let the market settle down", close the short, sell the 99-delta, "basically max
+  profit as there is not time value cost exiting the Dec-31st short call."
+- **Our view:** agree with his logic. A deep ITM short call with almost no time value left is exactly
+  the one a call buyer exercises the day before a payout, so this will happen to us too. It is NOT a
+  loss event if the long call is still there. But one open point: while short the shares he owes the
+  payout, and the long call does not receive it. A quick search found no early-assignment handling in our code
+  (it assumes short calls live to expiry). New candidate signal #19; links to #16 (year-end payouts).
+  Nothing to change now.
+
+### B. PMCC / long leg: buy the 99 delta, not the 70 delta (Dec 28)
+- Two goals: "The 99 effect" (the long moves "0.99 cents of a $1 move") and "pay LESS time value cost".
+  His ELIL figures: Mar-2027 99 delta strike $16.35, paid $16.40, time value $0.32/share; 70 delta
+  strike $29.69, paid $6.50, time value $2.53/share; Jun-2027 70 delta, time value $4.53/share.
+- **Our view:** agree - this confirms the 99-delta long leg our engine already uses (signal #2). Note:
+  his numbers do not all fit one share price (e.g. a $16.69 strike with a 70 delta in Jun looks like a
+  typo), so we take the direction of the argument, not the exact figures. The real trade-off he does
+  not mention: the 99 delta ties up about 2.5x more cash than the 70 delta, so it lowers size per dollar
+  - which fits our sizing lesson (#8). Nothing to change.
+
+### C. Apple: range trading between support levels (Dec 28)
+- "support at the $325 level"; Apple "fell to its long term support and rallied"; near-term range "top =
+  $345 bottom = $335 IF you're asking me". Holds "(2) AAPU positions ... 1 being for Jan-15th"; a new
+  downside trade "that $37 strike has be a starting point".
+- **Our view:** duplicates 2026-12-19 B (Apple at support). "All time highs again" is a forecast we do
+  not trade. The $37 strike as a low, assignment-OK starting point is +1 for signal #11.
+
+### D. Half-day sessions: roll ~1 hour before the early close (Dec 29)
+- "we close early on Thursday, so ROLL/CLOSE your Long Call trades ABOUT 1 hour prior to market close";
+  tax-loss harvesting "has to be done by Dec-31st".
+- **Our view:** sound habit, and +1 for signal #4 (roll the long BEFORE expiry). Desk note: the paper book
+  was last priced 2027-01-01, a market holiday, so that mark is likely Dec-31 prices carried over. Check
+  the marking job is not treating holidays and half-days as normal sessions. Tax is out of scope.
+
 ### RUNNING LEARNING SIGNAL (advise-only - do NOT wire without Yarden's ok; updated each week)
 1. **The catalyst-classification gap.** John's biggest edge over our mechanical gate = judging a dip as
    *profit-taking (buyable)* vs *fundamental break (avoid)*. Our gate can't see this. Candidate: extend
@@ -515,6 +559,7 @@ OTM or ITM, Dec-22 Mag-7 update UPRO/UDOW, Dec-23 Mag-7 setup ELIL). No text, no
    +1 2026-12-09 GGLL: still looks for bottoms "near the bottom of the Keltner Channel".
    +1 2026-12-24 "ALWAYS work your MID": limit below mid, step up. His "Zero time value cost" SOXL fill is
    an outlier; paper fills should never assume better than mid (desk check).
+   +1 2026-12-28 PMCC: buy the 99-delta long, not the 70 delta ("The 99 effect", less time value).
 3. **(2026-08-15) Long-call/short-call expiry offset.** John says he now buys the 99-delta long call
    ~2-3 weeks past the covered-call expiration as standard practice, not just when rolling underwater -
    a deliberate management buffer. Check whether `cpt_legs.py` matches this offset; if not, candidate
@@ -525,6 +570,7 @@ OTM or ITM, Dec-22 Mag-7 update UPRO/UDOW, Dec-23 Mag-7 setup ELIL). No text, no
    target - you must exit above it regardless of what you paid. Always roll the long BEFORE expiry or the
    market maker assigns you the shares. Our engine models no long-call roll at all - this is the spec for
    when we build it. Advise-only.
+   +1 2026-12-29 half-day: roll/close long calls "ABOUT 1 hour prior to market close".
 5. **(2026-08-27; TEMPERED 2026-12-01) John trades earnings via 2x ETFs, but only when LOW in range.** Oct-19 ELIL / Oct-20 METU he went hands-off when stretched into earnings - so our "earnings-soon=avoid" is mostly right; soften only for low-in-range names. He played NVDA earnings
    through NVDL (+$2,900 / 3 days). Tensions our `cpt_context` "earnings-soon = avoid" flag. Candidate: soften
    from AVOID to a size/structure caution. Verify against his earnings-trade video first; advise-only.
@@ -560,6 +606,7 @@ OTM or ITM, Dec-22 Mag-7 update UPRO/UDOW, Dec-23 Mag-7 setup ELIL). No text, no
    +1 2026-12-15 TNA $40 CSP "near its recent bottom", good second trade if assigned; pays only 0.88%/wk.
    AGAINST 2026-12-23 TNA $49 strike vs $49.13 cost: a small loss if assigned, taken out of "impatience"
    with 4 days left. His own rule broken, not a new rule.
+   +1 2026-12-28 AAPU: "$37 strike has be a starting point" for a new downside (low) trade.
 12. **(2026-12-01) 250-day MA as a support/context flag.** John cites it on S&P, TNA, DPST, META. Cheap to
    compute; advise-only.
    +1 2026-12-02 S&P re-took its 200-day MA - he uses 200 and 250; the idea is "a long MA", not one length.
@@ -575,6 +622,7 @@ OTM or ITM, Dec-22 Mag-7 update UPRO/UDOW, Dec-23 Mag-7 setup ELIL). No text, no
    the OCC may adjust strikes. No distribution handling in code. Desk check in late Dec before trusting a
    sudden overnight P&L move on a held ETF. Advise-only.
    +1 2026-12-16 AMZU "did not send out its late year distribution yet , so strike prices might be adjusted".
+   +1 2026-12-29 TNA $0.11 payout triggered early exercise of his deep ITM call (see #19).
 17. **(2026-12-19) Prefer names that held up in the correction (relative strength).** John Dec-16/17 picks
    AMZU and AAPU for their "resilience" while the market fell. Checkable (fall vs SPY/QQQ over N weeks).
    Watch only: his examples are self-selected, and FAS was also a "held up" pick that went under water.
@@ -582,3 +630,8 @@ OTM or ITM, Dec-22 Mag-7 update UPRO/UDOW, Dec-23 Mag-7 setup ELIL). No text, no
    a tax account; set aside profit in SGOV/SPYI so it is not all redeployed ("Where is it?"). Candidate for
    the paper book: a reporting-only line "realized profit banked" vs "capital at risk" - no change to
    sizing or trades. We would use REALIZED profit, not his "Projected Premium Profit". Advise-only.
+19. **(2027-01-02) Early assignment before a payout.** John Dec-29: TNA $45.50 deep ITM call exercised early
+   ahead of a $0.11 payout; he ends up short shares, hedged by the 99-delta long, then closes both. Our
+   code appears to assume short calls live to expiry. Candidate: flag "deep ITM + little time value + payout
+   before expiry" as assignment risk, and model the short-shares state (who owes the payout). One data
+   point; advise-only.
